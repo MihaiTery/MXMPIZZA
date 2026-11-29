@@ -20,6 +20,8 @@ Workflow-ul `.github/workflows/pages.yml` publică ramura `main` prin GitHub Act
 
 URL public: https://mihaitery.github.io/MXMPIZZA/
 
+Pagina `404.html` păstrează identitatea MXM, oferă întoarcere către homepage și meniu și folosește căi absolute sub `/MXMPIZZA/`, inclusiv pentru URL-uri necunoscute din subdirectoare. Pagina de eroare este `noindex` și nu cere JavaScript.
+
 ## Hero animat
 
 Logo-ul original este afișat în primul ecran. Pizza este desenată în CSS și reacționează la cursor pe dispozitive cu pointer fin; levitația și aura se opresc în afara ecranului și când fila este ascunsă. `prefers-reduced-motion` păstrează compoziția statică. Direcția rămâne în așteptarea verificării ownerului.

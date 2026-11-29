@@ -839,6 +839,48 @@
       ],
       "title": "MXM PIZZA — poftă la orice oră",
       "metaDescription": "Catalogul MXM PIZZA: pizza, shaorma, meniuri, paste, salate, deserturi și băuturi. Comenzile online sunt în pregătire."
+    },
+    {
+      "path": "/404",
+      "title": "Pagina nu a fost găsită | MXM PIZZA",
+      "metaDescription": "Pagina căutată nu există. Revino la MXM PIZZA sau explorează meniul.",
+      "sections": [
+        {
+          "id": "not-found",
+          "narrativeRole": "error",
+          "componentId": "component.section.story.v1",
+          "variantId": "quiet",
+          "compositionId": "composition.type-led.v1",
+          "compositionParams": {},
+          "componentParams": {},
+          "contentSlots": [
+            {
+              "name": "section.heading",
+              "status": "authored",
+              "value": "Pofta a luat-o pe alt drum."
+            },
+            {
+              "name": "section.body",
+              "status": "authored",
+              "value": "Pagina pe care o cauți nu există sau s-a mutat."
+            },
+            {
+              "name": "button.primary",
+              "status": "authored",
+              "value": {
+                "label": "Înapoi acasă",
+                "href": "/MXMPIZZA/"
+              }
+            }
+          ],
+          "responsive": {
+            "mobile": "One-column 404 message with home and menu links",
+            "desktop": "404 pizza motif beside return message"
+          },
+          "effectBindings": [],
+          "nextSectionId": null
+        }
+      ]
     }
   ],
   "responsive": {
