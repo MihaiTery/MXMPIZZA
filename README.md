@@ -4,7 +4,7 @@ Site static în limba română pentru meniul MXM PIZZA. Deschide-l printr-un ser
 
 ## Conținut și integrare
 
-- `menu.json` conține 78 de poziții: 55 de produse extrase din cele șase documente `.docx` copiate în `source-docs/`, 15 variante de pizza de 50 cm propuse și trei supe cremă cu rețete furnizate de client și cinci băuturi adăugate ulterior. `scripts-generate-menu.py` documentează extracția inițială. Editările comerciale viitoare se fac în `menu.json`.
+- `menu.json` conține 80 de poziții: 55 de produse extrase din cele șase documente `.docx` din `source-docs/`, 15 variante de pizza de 50 cm, trei supe cremă, cinci băuturi adăugate ulterior și două variante de cartofi. `scripts-generate-menu.py` generează catalogul; corecturile editoriale se află în `menu_editorial.py`.
 - `price: null` și `available: null` înseamnă informații neconfirmate. Nu publica prețuri sau stocuri fără datele clientului.
 - Coșul folosește `localStorage` doar pentru demonstrație. Contul este o interfață fără autentificare. Butonul de finalizare este dezactivat. Integrarea cu platforma de comenzi trebuie să furnizeze prețuri, disponibilitate, autentificare și plasarea reală a comenzilor.
 - Adresa și telefonul sunt afișate ca informații în curs de confirmare. Nu există date de contact fictive publicate.
@@ -36,7 +36,7 @@ Poziția fixă a coșului are fallback CSS explicit pentru browsere desktop care
 
 ## Extinderea meniului
 
-Catalogul are 78 de poziții: 55 extrase din documentele clientului, 15 variante pizza de 50 cm derivate din rețetele de 32 cm trei supe cremă cu rețete furnizate ulterior de client și cinci băuturi noi. Variantele 50 cm nu copiază gramajele de 32 cm; cantitățile și disponibilitatea trebuie confirmate. Supele nu mai sunt marcate mock; prețurile, gramajele și disponibilitatea rămân neconfirmate. Butonul de apel afișează doar `07xx xxx xxx · DEMO` și nu inițiază apeluri.
+Catalogul are 80 de poziții: 55 din documentele clientului, 15 variante pizza de 50 cm, trei supe cremă, cinci băuturi și două variante de cartofi. Variantele de 50 cm nu copiază gramajele de 32 cm; cantitățile și disponibilitatea trebuie confirmate. Supele nu sunt marcate mock; prețurile, gramajele și disponibilitatea rămân neconfirmate. Butonul de apel afișează doar `07xx xxx xxx · DEMO` și nu inițiază apeluri.
 
 Butonul alb „Sună” este fix în dreapta jos, deasupra coșului și a widgetului WhatsApp, pe mobil și desktop. Rămâne demonstrativ.
 
@@ -51,3 +51,9 @@ Denumirea „Paste cu pui și ciuperci” este corectată în generator și în 
 `menu_editorial.py` conține corecturile ortografice pentru toate cele 55 de produse din documente. Generatorul aplică aceste corecturi înainte de a crea cele 15 variante pizza de 50 cm. Cele trei supe rămân conform rețetelor furnizate ulterior. Cantitățile și totalurile din documentele originale nu au fost recalculate; la Pizza Quattro Stagioni documentul notează „ciuperci 20” fără unitate, afișată ca „cantitate de confirmat”.
 
 Băuturile adăugate ulterior: Fresh de portocale, Ayran, Heineken 0,33 l, Stella Artois 0,33 l și Ursus 0,33 l. Prețurile și disponibilitatea sunt încă neconfirmate.
+
+## Configurator și grile noi
+
+`options.json` conține 19 extra-uri pizza, alegerea obligatorie Penne/Spaghete pentru paste, extra sos pentru toate pastele, două extra-uri de carne pentru shaorma și 13 sosuri. La shaorma se cere cel puțin un sos; mai multe pot fi bifate. Nu există limite sau prețuri pentru extra-uri în datele furnizate, deci nu se calculează totaluri. Coșul demonstrativ păstrează separat configurațiile diferite ale aceluiași produs în `localStorage` și migrează automat coșul demonstrativ vechi.
+
+Sosurile au o grilă proprie și pot fi adăugate în coșul demonstrativ. Două variante de cartofi sunt în meniul principal și într-o grilă dedicată. Pentru comenzi reale, platforma separată trebuie să confirme prețurile, gramajele, disponibilitatea, limitele de selecție și regulile de preparare. Interfața folosește acum accent roșu. Verificarea vizuală și funcțională rămâne pending pentru owner.

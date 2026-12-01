@@ -114,7 +114,7 @@
         "onAccent": "#FFFFFF"
       },
       "motionLanguage": "deliberate, slow",
-      "motif": "Logo transparent în header, scânteie, cercul pizza și aura de cuptor.",
+      "motif": "Logo transparent, roșu intens, scânteie, cercul pizza și aura de cuptor.",
       "narrative": "full-site",
       "dominantInteraction": "editorial-gallery",
       "heroToPage": "carry the recipe motif into authored sections",
@@ -223,13 +223,15 @@
     "sourceSections": [
       "hero nocturn",
       "bandă de categorii în mișcare",
-      "catalog complet",
+      "catalog configurabil",
+      "grilă de sosuri",
+      "grilă de cartofi",
       "pauză de brand",
       "comandă în pregătire",
       "footer"
     ],
     "motif": "Cercul pizza, scânteia și roșul focului leagă toate secțiunile.",
-    "transitionGuidance": "Banda roșie se derulează continuu dinspre dreapta spre stânga între hero și catalog, apoi se oprește când iese din ecran.",
+    "transitionGuidance": "Hero-ul roșu duce în catalogul configurabil, apoi în grilele dedicate sosurilor și cartofilor înainte de capitolul de brand și explicația comenzilor.",
     "endingGuidance": "Logo-ul original închide pagina lângă starea reală a comenzilor.",
     "chapters": [
       {
@@ -246,6 +248,16 @@
         "page": "/",
         "sectionId": "menu",
         "role": "catalog"
+      },
+      {
+        "page": "/",
+        "sectionId": "sauces",
+        "role": "sauce-grid"
+      },
+      {
+        "page": "/",
+        "sectionId": "fries",
+        "role": "fries-grid"
       },
       {
         "page": "/",
@@ -288,15 +300,15 @@
       }
     ]
   },
-  "artDirectionRationale": "Logo transparent în dreapta sus; titluri de produse roșu-portocaliu și filtre încadrate preiau accentul de foc al identității.",
+  "artDirectionRationale": "Logo-ul original și roșul intens ghidează interfața. Catalogul configurabil, grila sosurilor și grila cartofilor folosesc aceeași tipografie și aceeași structură de card.",
   "technologyDecision": {
     "source": "technology.selection.v1",
     "status": "decided",
     "strategy": "new",
-    "stack": "HTML, CSS și JavaScript fără framework; catalog JSON; logo original decupat transparent și pizza CSS reactivă; widget WhatsApp demonstrativ local.",
-    "rationale": "Catalogul, coșul și widgetul demonstrativ funcționează static până la integrarea platformei de comenzi și a unui număr WhatsApp real.",
+    "stack": "HTML, CSS și JavaScript fără framework; menu.json și options.json; configurator și coș demonstrativ în localStorage; GitHub Pages.",
+    "rationale": "Opțiunile și selecțiile pot fi demonstrate static. Prețurile, disponibilitatea și plasarea comenzilor vor fi conectate ulterior la platforma separată.",
     "deployment": "GitHub Pages la https://mihaitery.github.io/MXMPIZZA/.",
-    "maintenance": "Produsele și, ulterior, prețurile/disponibilitatea se actualizează în menu.json. Integrarea platformei separate va înlocui interfețele demonstrative."
+    "maintenance": "Produsele se actualizează în generator/menu.json; extra-urile și sosurile în options.json. Platforma separată va furniza prețuri, disponibilitate, conturi și comenzi."
   },
   "style": {
     "id": "style.architectural-editorial.v1",
@@ -308,10 +320,10 @@
       "background": "#10100f",
       "surface": "#1a1a17",
       "text": "#f3f0e7",
-      "accent": "#ef432e",
+      "accent": "#c7142c",
       "onAccent": "#ffffff",
       "darkSurface": "#10100f",
-      "accentLight": "#ffc970"
+      "accentLight": "#ee324b"
     },
     "typography": {
       "baseSizePx": 17,
@@ -357,7 +369,6 @@
   "interactionDesign": {
     "source": "ux.motion-design.v1",
     "selectedPrinciples": [
-      3,
       6,
       8,
       10,
@@ -367,7 +378,7 @@
       18,
       19
     ],
-    "rationale": "Banda animată adaugă energie între hero și catalog fără a bloca navigarea. Cele două secvențe identice produc o buclă fără întreruperi.",
+    "rationale": "Configurarea este contextuală: extra-urile pizza sunt opționale, tipul de paste este obligatoriu, iar shaorma cere cel puțin un sos. Coșul păstrează separat variantele cu selecții diferite.",
     "tokens": {
       "feedbackMs": 150,
       "commonTransitionMs": 240,
@@ -384,10 +395,11 @@
       "keyboard": "Dialoguri native, focus vizibil și link de salt.",
       "reducedMotion": "Logo și pizza statice; fără tilt, levitație sau scroll animat.",
       "whatsapp": "Widget demonstrativ accesibil pe mobil și desktop; deschide dialog, permite redactare locală și sugestii de mesaj; trimiterea rămâne dezactivată până la adăugarea numărului.",
-      "cart": "Pe mobil, coșul fix este centrat deasupra perechii apel–WhatsApp; pe desktop rămâne între celelalte controale fixe. Coșul rămâne demonstrativ.",
+      "cart": "Coșul demonstrativ rămâne fix în viewport și păstrează opțiunile fiecărei poziții în localStorage; combinațiile diferite nu se contopesc.",
       "categories": "Butoane încadrate cu stare activă contrastantă; săgeți de derulare orizontală, dezactivate la capete; navigare prin tastatură și atingere.",
       "call": "Pe mobil, apelul demonstrativ este lângă WhatsApp, sub coș; pe desktop rămâne în coloana de controale fixe din dreapta jos. Nu există link tel: sau apel real.",
-      "ticker": "Banda de categorii se derulează continuu în buclă; se oprește la hover, în afara ecranului, când fila este ascunsă și pentru prefers-reduced-motion."
+      "ticker": "Banda de categorii se derulează continuu în buclă; se oprește la hover, în afara ecranului, când fila este ascunsă și pentru prefers-reduced-motion.",
+      "configuration": "Dialog nativ pentru opțiuni, cu câmpuri radio pentru Penne/Spaghete, bife pentru extra-uri și sosuri, mesaje de eroare accesibile și adăugare în coș doar după alegerile obligatorii."
     }
   },
   "performanceEngineering": {
@@ -401,9 +413,9 @@
     "rationale": "Nu există framework sau video; imaginea logo-ului din footer este încărcată lazy, hero-ul este CSS.",
     "strategies": {
       "criticalMedia": "Logo transparent WebP încărcat prioritar în header, cu dimensiuni intrinseci; pizza este CSS și are dimensiune stabilă.",
-      "javascript": "Pointermove coalescat cu requestAnimationFrame, dezactivat în afara hero-ului și pe dispozitive tactile; fără dependențe noi.",
+      "javascript": "Două fișiere JSON statice și un singur script fără framework; selecțiile sunt procesate local, fără request de checkout.",
       "loading": "Logo din footer lazy; fără autoplay.",
-      "data": "JSON local; backend neaplicabil până la integrarea comenzilor.",
+      "data": "menu.json și options.json statice; fără backend sau prețuri simulate.",
       "animation": "Banda folosește doar transform CSS; IntersectionObserver și Page Visibility opresc animația când nu este vizibilă."
     },
     "verification": {
@@ -418,7 +430,7 @@
       {
         "path": "/",
         "title": "MXM PIZZA — poftă la orice oră",
-        "description": "MXM PIZZA: pizza 32 și 50 cm, shaorma, meniuri, paste, salate, trei supe cremă, deserturi și băuturi. Comenzile online sunt în pregătire."
+        "description": "MXM PIZZA: meniu cu pizza, shaorma, paste, supe, sosuri și cartofi. Configurarea și coșul sunt demonstrative; comenzile online sunt în pregătire."
       }
     ],
     "crawlPlan": "noindex pentru preview public; canonical către URL-ul GitHub Pages. Elimină noindex numai după confirmarea datelor comerciale și lansarea comenzilor.",
@@ -579,7 +591,7 @@
             "fingerprint": "1ea3ec41f6a0401b80a301006d6249773226281d441a0dbf893b792dd501d64b",
             "brandAnchor": {
               "brand": "MXM PIZZA",
-              "offer": "78 de produse și variante: 55 din documente, 15 pizza de 50 cm propuse, 3 supe cremă și 5 băuturi adăugate la cererea clientului",
+              "offer": "80 de produse și variante în meniul principal, 13 sosuri și configurare demo pentru pizza, paste și shaorma",
               "audience": "clienți din București",
               "goal": "meniu complet și pregătire pentru comenzi online"
             },
@@ -706,7 +718,7 @@
             {
               "name": "section.body",
               "status": "authored",
-              "value": "78 de produse și variante, cu titluri roșu-portocaliu, categorii încadrate și săgeți de derulare."
+              "value": "80 de produse și variante, cu configurator pentru pizza, paste și shaorma; prețurile sunt în curs de confirmare."
             },
             {
               "name": "section.heading",
@@ -716,7 +728,7 @@
             {
               "name": "features.items",
               "status": "authored",
-              "value": "78 de poziții în menu.json: 55 din documente, 15 variante pizza 50 cm propuse, 3 supe cremă și 5 băuturi adăugate ulterior."
+              "value": "80 de produse și variante în menu.json, inclusiv două variante de cartofi; pizza, pastele și shaorma au opțiuni configurabile."
             },
             {
               "name": "menu.copyCorrection",
@@ -726,7 +738,81 @@
             {
               "name": "menu.editorialStatus",
               "status": "authored",
-              "value": "Denumirile inițiale au fost revizuite ortografic; cele cinci băuturi noi folosesc ortografia mărcilor Heineken și Stella Artois. Cantitățile din documentele sursă nu au fost modificate."
+              "value": "Denumirile și descrierile meniului au fost revizuite; noile opțiuni de extra au fost transcrise cu diacritice și ortografie corectă."
+            }
+          ],
+          "responsive": {
+            "mobile": "semantic single-column flow",
+            "desktop": "adapt component to content and brand signature"
+          },
+          "nextSectionId": "sauces",
+          "effectBindings": []
+        },
+        {
+          "id": "sauces",
+          "narrativeRole": "sauce-grid",
+          "componentId": "component.section.features-grid.v1",
+          "variantId": "balanced",
+          "compositionId": "composition.modular-grid.v1",
+          "compositionParams": {
+            "columns": 3.272
+          },
+          "compositionStatus": "selected",
+          "requestedCompositionId": null,
+          "suggestedCompositionId": null,
+          "componentParams": {},
+          "contentSlots": [
+            {
+              "name": "section.heading",
+              "status": "authored",
+              "value": "Sosuri pentru orice poftă."
+            },
+            {
+              "name": "section.body",
+              "status": "authored",
+              "value": "13 sosuri în grilă proprie; aceleași opțiuni sunt disponibile la configurarea shaormei."
+            },
+            {
+              "name": "features.items",
+              "status": "authored",
+              "value": "13 sosuri în grilă proprie; aceleași opțiuni sunt disponibile la configurarea shaormei."
+            }
+          ],
+          "responsive": {
+            "mobile": "semantic single-column flow",
+            "desktop": "adapt component to content and brand signature"
+          },
+          "nextSectionId": "fries",
+          "effectBindings": []
+        },
+        {
+          "id": "fries",
+          "narrativeRole": "fries-grid",
+          "componentId": "component.section.features-grid.v1",
+          "variantId": "balanced",
+          "compositionId": "composition.modular-grid.v1",
+          "compositionParams": {
+            "columns": 3.272
+          },
+          "compositionStatus": "selected",
+          "requestedCompositionId": null,
+          "suggestedCompositionId": null,
+          "componentParams": {},
+          "contentSlots": [
+            {
+              "name": "section.heading",
+              "status": "authored",
+              "value": "Cartofi cum îți plac."
+            },
+            {
+              "name": "section.body",
+              "status": "authored",
+              "value": "Cartofi prăjiți simpli și cartofi prăjiți cu usturoi, parmezan și pătrunjel."
+            },
+            {
+              "name": "features.items",
+              "status": "authored",
+              "value": "Cartofi prăjiți simpli și cartofi prăjiți cu usturoi, parmezan și pătrunjel."
             }
           ],
           "responsive": {

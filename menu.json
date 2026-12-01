@@ -414,6 +414,24 @@
     "available": null
   },
   {
+    "id": "fries-plain",
+    "category": "cartofi",
+    "name": "Cartofi prăjiți simpli",
+    "description": "Cartofi prăjiți simpli.",
+    "price": null,
+    "available": null,
+    "source": "client"
+  },
+  {
+    "id": "fries-garlic",
+    "category": "cartofi",
+    "name": "Cartofi prăjiți cu usturoi, parmezan și pătrunjel",
+    "description": "Cartofi prăjiți cu usturoi, parmezan și pătrunjel.",
+    "price": null,
+    "available": null,
+    "source": "client"
+  },
+  {
     "id": "p34",
     "category": "paste",
     "name": "Paste arrabbiata",

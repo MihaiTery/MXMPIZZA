@@ -1,52 +1,43 @@
-const categories={all:'Tot meniul',pizza:'Pizza 32 cm',pizza50:'Pizza 50 cm',shaorma:'Shaorma & kebab',meniu:'Meniuri & schnitzel',paste:'Paste',salate:'Salate',supe:'Supe cremă',deserturi:'Deserturi',bauturi:'Băuturi'};
-const state={items:[],category:'all',search:'',cart:readCart()};
+const categories={all:'Tot meniul',pizza:'Pizza 32 cm',pizza50:'Pizza 50 cm',shaorma:'Shaorma & kebab',meniu:'Meniuri & șnițele',cartofi:'Cartofi',paste:'Paste',salate:'Salate',supe:'Supe cremă',deserturi:'Deserturi',bauturi:'Băuturi'};
+const state={items:[],options:null,sauces:[],category:'all',search:'',cart:readCart(),configuring:null};
 const grid=document.querySelector('#menuGrid');
 const filters=document.querySelector('#categoryFilters');
 const count=document.querySelector('#resultCount');
-function readCart(){try{return JSON.parse(localStorage.getItem('mxm-demo-cart')||'{}')}catch{return {}}}
-function saveCart(){localStorage.setItem('mxm-demo-cart',JSON.stringify(state.cart));renderCart()}
-function safe(s){return String(s??'').replace(/[&<>"']/g,c=>({'&':'&amp;','<':'&lt;','>':'&gt;','"':'&quot;',"'":'&#39;'}[c]))}
+const configDialog=document.querySelector('#configDialog');
+const configForm=document.querySelector('#configForm');
+const configFields=document.querySelector('#configFields');
+const configError=document.querySelector('#configError');
+
+function safe(value){return String(value??'').replace(/[&<>"']/g,char=>({'&':'&amp;','<':'&lt;','>':'&gt;','"':'&quot;',"'":'&#39;'}[char]))}
+function readCart(){try{const stored=JSON.parse(localStorage.getItem('mxm-demo-cart')||'[]');if(Array.isArray(stored))return stored.filter(line=>line&&line.id&&line.quantity>0);if(stored&&typeof stored==='object')return Object.entries(stored).filter(([,quantity])=>quantity>0).map(([id,quantity])=>({id,quantity,options:{shape:null,extras:[],sauces:[]},key:JSON.stringify([id,null,[],[]])}));return []}catch{return []}}
+function saveCart(){try{localStorage.setItem('mxm-demo-cart',JSON.stringify(state.cart))}catch{}renderCart()}
+function itemById(id){return state.items.find(item=>item.id===id)||state.sauces.find(item=>item.id===id)}
+function isShawarma(item){return item.category==='shaorma'&&item.name.toLocaleLowerCase('ro').startsWith('shaorma')}
+function isConfigurable(item){return item.category==='pizza'||item.category==='pizza50'||item.category==='paste'||isShawarma(item)}
+function normalizedOptions(options={}){return {shape:options.shape||null,extras:[...(options.extras||[])].sort(),sauces:[...(options.sauces||[])].sort()}}
+function addItem(id,options={}){const normalized=normalizedOptions(options);const key=JSON.stringify([id,normalized.shape,normalized.extras,normalized.sauces]);const line=state.cart.find(entry=>entry.key===key);if(line)line.quantity+=1;else state.cart.push({id,key,quantity:1,options:normalized});saveCart()}
+function optionName(id,group=null){const groups=group?[group]:['pizzaExtras','pastaExtras','shawarmaExtras'];for(const selected of groups){const found=state.options?.[selected]?.find(option=>option.id===id);if(found)return found.name}return id}
+function configurationSummary(options){const parts=[];if(options?.shape)parts.push(optionName(options.shape,'pastaShapes'));if(options?.extras?.length)parts.push('Extra: '+options.extras.map(id=>optionName(id)).join(', '));if(options?.sauces?.length)parts.push('Sos: '+options.sauces.map(id=>optionName(id,'sauces')).join(', '));return parts.join(' · ')}
+function renderCart(){const lines=state.cart.filter(line=>line.quantity>0&&itemById(line.id));const total=lines.reduce((sum,line)=>sum+line.quantity,0);document.querySelector('#cartCount').textContent=total;document.querySelector('#cartItems').innerHTML=lines.length?lines.map(line=>{const index=state.cart.indexOf(line);const item=itemById(line.id);const summary=configurationSummary(line.options);return `<div class="cart-row"><div><strong>${safe(item.name)}</strong>${summary?`<small class="cart-config">${safe(summary)}</small>`:''}<small>Preț în curs de confirmare</small></div><div class="qty"><button type="button" data-cart-index="${index}" data-delta="-1" aria-label="Scade cantitatea pentru ${safe(item.name)}">−</button><span>${line.quantity}</span><button type="button" data-cart-index="${index}" data-delta="1" aria-label="Crește cantitatea pentru ${safe(item.name)}">+</button></div></div>`}).join(''):'<p class="empty-results">Coșul este gol. Alege ceva bun din meniu.</p>';document.querySelector('#cartSummary').textContent=`${total} ${total===1?'produs':'produse'} · Total indisponibil până la publicarea prețurilor.`}
 function renderFilters(){const left=filters.scrollLeft;filters.innerHTML=Object.entries(categories).map(([key,label])=>`<button type="button" data-category="${key}" aria-pressed="${state.category===key}">${label}</button>`).join('');filters.scrollLeft=left;requestAnimationFrame(updateCategoryArrows)}
-function renderMenu(){const q=state.search.toLocaleLowerCase('ro').trim();const shown=state.items.filter(item=>(state.category==='all'||item.category===state.category)&&(!q||`${item.name} ${item.description}`.toLocaleLowerCase('ro').includes(q)));count.textContent=`${shown.length} ${shown.length===1?'produs':'produse'} afișate`;grid.innerHTML=shown.length?shown.map((item,index)=>`<article class="product-card"><div class="product-top"><div class="product-labels"><span class="product-category">${safe(categories[item.category])}</span>${item.badge?`<span class="product-badge">${safe(item.badge)}</span>`:''}</div><span class="product-index">${String(index+1).padStart(2,'0')}</span></div><h3>${safe(item.name)}</h3><p>${safe(item.description||'Detalii în curs de confirmare.')}</p><div class="product-bottom"><span class="price-pending">Preț în curând</span><button class="add-button" type="button" data-add="${item.id}" aria-label="Adaugă ${safe(item.name)} în coșul demonstrativ">+ Coș demo</button></div></article>`).join(''):'<p class="empty-results">Nu am găsit produse pentru această căutare.</p>'}
-function renderCart(){const entries=Object.entries(state.cart).filter(([,qty])=>qty>0);const total=entries.reduce((n,[,qty])=>n+qty,0);document.querySelector('#cartCount').textContent=total;document.querySelector('#cartItems').innerHTML=entries.length?entries.map(([id,qty])=>{const item=state.items.find(x=>x.id===id);if(!item)return '';return `<div class="cart-row"><div><strong>${safe(item.name)}</strong><small>Preț în curs de confirmare</small></div><div class="qty"><button type="button" data-qty="${id}" data-delta="-1" aria-label="Scade cantitatea pentru ${safe(item.name)}">−</button><span>${qty}</span><button type="button" data-qty="${id}" data-delta="1" aria-label="Crește cantitatea pentru ${safe(item.name)}">+</button></div></div>`}).join(''):'<p class="empty-results">Coșul este gol. Alege ceva bun din meniu.</p>';document.querySelector('#cartSummary').textContent=`${total} ${total===1?'produs':'produse'} · Total indisponibil până la publicarea prețurilor.`}
-filters.addEventListener('click',e=>{const b=e.target.closest('[data-category]');if(!b)return;state.category=b.dataset.category;renderFilters();renderMenu();filters.querySelector(`[data-category="${state.category}"]`)?.scrollIntoView({block:'nearest',inline:'center',behavior:matchMedia('(prefers-reduced-motion: reduce)').matches?'auto':'smooth'})});
-document.querySelector('#menuSearch').addEventListener('input',e=>{state.search=e.target.value;renderMenu()});
-grid.addEventListener('click',e=>{const b=e.target.closest('[data-add]');if(!b)return;state.cart[b.dataset.add]=(state.cart[b.dataset.add]||0)+1;saveCart();b.textContent='Adăugat ✓';setTimeout(()=>b.textContent='+ Coș demo',900)});
-document.querySelector('#cartItems').addEventListener('click',e=>{const b=e.target.closest('[data-qty]');if(!b)return;const id=b.dataset.qty;state.cart[id]=Math.max(0,(state.cart[id]||0)+Number(b.dataset.delta));if(!state.cart[id])delete state.cart[id];saveCart()});
+function productCard(item,index){const configure=isConfigurable(item);return `<article class="product-card"><div class="product-top"><div class="product-labels"><span class="product-category">${safe(categories[item.category])}</span>${item.badge?`<span class="product-badge">${safe(item.badge)}</span>`:''}</div><span class="product-index">${String(index+1).padStart(2,'0')}</span></div><h3>${safe(item.name)}</h3><p>${safe(item.description||'Detalii în curs de confirmare.')}</p><div class="product-bottom"><span class="price-pending">Preț în curând</span><button class="add-button" type="button" ${configure?`data-config="${safe(item.id)}"`:`data-add="${safe(item.id)}"`} aria-label="${configure?'Configurează':'Adaugă'} ${safe(item.name)}${configure?'':' în coșul demonstrativ'}">${configure?'Configurează ↗':'+ Coș demo'}</button></div></article>`}
+function renderMenu(){const query=state.search.toLocaleLowerCase('ro').trim();const shown=state.items.filter(item=>(state.category==='all'||item.category===state.category)&&(!query||`${item.name} ${item.description}`.toLocaleLowerCase('ro').includes(query)));count.textContent=`${shown.length} ${shown.length===1?'produs':'produse'} afișate`;grid.innerHTML=shown.length?shown.map(productCard).join(''):'<p class="empty-results">Nu am găsit produse pentru această căutare.</p>'}
+function renderSauces(){document.querySelector('#sauceGrid').innerHTML=state.sauces.map((item,index)=>`<article class="addon-card"><span class="addon-index">${String(index+1).padStart(2,'0')}</span><span class="addon-type">SOS</span><h3>${safe(item.name)}</h3><div class="addon-bottom"><span>Preț în curând</span><button type="button" data-add="${safe(item.id)}" aria-label="Adaugă ${safe(item.name)} în coșul demonstrativ">+ Coș demo</button></div></article>`).join('')}
+function renderFries(){document.querySelector('#friesGrid').innerHTML=state.items.filter(item=>item.category==='cartofi').map((item,index)=>`<article class="addon-card"><span class="addon-index">0${index+1}</span><span class="addon-type">CARTOFI</span><h3>${safe(item.name)}</h3><div class="addon-bottom"><span>Preț în curând</span><button type="button" data-add="${safe(item.id)}" aria-label="Adaugă ${safe(item.name)} în coșul demonstrativ">+ Coș demo</button></div></article>`).join('')}
+function choiceGroup(title,help,name,options,type){return `<fieldset class="choice-group"><legend>${safe(title)}</legend>${help?`<p>${safe(help)}</p>`:''}<div class="choice-grid">${options.map(option=>`<label class="choice"><input type="${type}" name="${name}" value="${safe(option.id)}"><span>${safe(option.name)}</span></label>`).join('')}</div></fieldset>`}
+function openConfigurator(id){const item=itemById(id);if(!item||!state.options)return;state.configuring=item;configError.hidden=true;configError.textContent='';document.querySelector('#configTitle').textContent=item.name;let intro='Alege extra-urile dorite. Poți continua și fără extra-uri.';let html='';if(item.category==='pizza'||item.category==='pizza50')html=choiceGroup('Extra-uri pizza','Alege oricâte dorești.','extra',state.options.pizzaExtras,'checkbox');if(item.category==='paste'){intro='Alege obligatoriu tipul de paste, apoi adaugă extra sos dacă dorești.';html=choiceGroup('Tipul de paste · obligatoriu','Alege o singură variantă.','shape',state.options.pastaShapes,'radio')+choiceGroup('Extra-uri paste','Opțional.','extra',state.options.pastaExtras,'checkbox')}if(isShawarma(item)){intro='Alege cel puțin un sos pentru shaorma. Poți bifa mai multe și poți adăuga extra carne.';html=choiceGroup('Sosuri · obligatoriu','Bifează sosul sau sosurile dorite.','sauce',state.options.sauces,'checkbox')+choiceGroup('Extra carne','Opțional.','extra',state.options.shawarmaExtras,'checkbox')}document.querySelector('#configIntro').textContent=intro;configFields.innerHTML=html;configDialog.showModal()}
+
+filters.addEventListener('click',event=>{const button=event.target.closest('[data-category]');if(!button)return;state.category=button.dataset.category;renderFilters();renderMenu();filters.querySelector(`[data-category="${state.category}"]`)?.scrollIntoView({block:'nearest',inline:'center',behavior:matchMedia('(prefers-reduced-motion: reduce)').matches?'auto':'smooth'})});
+document.querySelector('#menuSearch').addEventListener('input',event=>{state.search=event.target.value;renderMenu()});
+document.addEventListener('click',event=>{const configure=event.target.closest('[data-config]');if(configure){openConfigurator(configure.dataset.config);return}const add=event.target.closest('[data-add]');if(!add)return;addItem(add.dataset.add);const previous=add.textContent;add.textContent='Adăugat ✓';setTimeout(()=>{if(add.isConnected)add.textContent=previous},900)});
+configForm.addEventListener('submit',event=>{event.preventDefault();const item=state.configuring;if(!item)return;const data=new FormData(configForm);const options={shape:data.get('shape')||null,extras:data.getAll('extra'),sauces:data.getAll('sauce')};if(item.category==='paste'&&!options.shape&&state.options.rules.pastaShapes.min>0){configError.textContent='Alege Penne sau Spaghete.';configError.hidden=false;configFields.querySelector('input[name="shape"]')?.focus();return}if(isShawarma(item)&&options.sauces.length<state.options.rules.shawarmaSauces.min){configError.textContent='Alege cel puțin un sos pentru shaorma.';configError.hidden=false;configFields.querySelector('input[name="sauce"]')?.focus();return}addItem(item.id,options);configDialog.close();state.configuring=null});
+document.querySelector('#cartItems').addEventListener('click',event=>{const button=event.target.closest('[data-cart-index]');if(!button)return;const index=Number(button.dataset.cartIndex);const line=state.cart[index];if(!line)return;line.quantity=Math.max(0,line.quantity+Number(button.dataset.delta));if(!line.quantity)state.cart.splice(index,1);saveCart()});
 document.querySelector('#cartButton').addEventListener('click',()=>document.querySelector('#cartDialog').showModal());
 document.querySelector('#accountButton').addEventListener('click',()=>document.querySelector('#accountDialog').showModal());
-document.querySelectorAll('[data-close]').forEach(b=>b.addEventListener('click',()=>document.getElementById(b.dataset.close).close()));
-document.querySelectorAll('dialog').forEach(d=>d.addEventListener('click',e=>{if(e.target===d)d.close()}));
-fetch('menu.json?v=drinks-5').then(r=>r.json()).then(items=>{state.items=items;renderFilters();renderMenu();renderCart()}).catch(()=>{grid.innerHTML='<p class="empty-results">Meniul nu s-a putut încărca. Reîncarcă pagina.</p>'});
+document.querySelectorAll('[data-close]').forEach(button=>button.addEventListener('click',()=>document.getElementById(button.dataset.close).close()));
+document.querySelectorAll('dialog').forEach(dialog=>dialog.addEventListener('click',event=>{if(event.target===dialog)dialog.close()}));
+Promise.all([fetch('menu.json?v=red-config-1').then(response=>response.json()),fetch('options.json?v=red-config-1').then(response=>response.json())]).then(([items,options])=>{state.items=items;state.options=options;state.sauces=options.sauces.map(sauce=>({id:`sauce-${sauce.id}`,category:'sosuri',name:sauce.name,description:'',price:null,available:null}));renderFilters();renderMenu();renderSauces();renderFries();renderCart()}).catch(()=>{grid.innerHTML='<p class="empty-results">Meniul nu s-a putut încărca. Reîncarcă pagina.</p>';document.querySelector('#sauceGrid').textContent='Sosurile nu s-au putut încărca.'});
 
-// Pointer motion stays on the decorative pizza; text and controls remain still.
-(()=>{
- const hero=document.querySelector('.hero');
- const art=document.querySelector('.hero-art');
- if(!hero||!art)return;
- const reduced=matchMedia('(prefers-reduced-motion: reduce)');
- const fine=matchMedia('(hover: hover) and (pointer: fine)');
- let visible=true,frame=0,targetX=0,targetY=0;
- const reset=()=>{targetX=targetY=0;art.style.setProperty('--move-x','0px');art.style.setProperty('--move-y','0px');art.style.setProperty('--tilt-x','0deg');art.style.setProperty('--tilt-y','0deg')};
- const update=()=>{frame=0;if(!visible||reduced.matches||!fine.matches)return reset();art.style.setProperty('--move-x',`${(targetX*24).toFixed(1)}px`);art.style.setProperty('--move-y',`${(targetY*20).toFixed(1)}px`);art.style.setProperty('--tilt-x',`${(-targetY*9).toFixed(1)}deg`);art.style.setProperty('--tilt-y',`${(targetX*9).toFixed(1)}deg`)};
- art.addEventListener('pointermove',e=>{if(!visible||reduced.matches||!fine.matches)return;const r=art.getBoundingClientRect();targetX=Math.max(-1,Math.min(1,((e.clientX-r.left)/r.width-.5)*2));targetY=Math.max(-1,Math.min(1,((e.clientY-r.top)/r.height-.5)*2));if(!frame)frame=requestAnimationFrame(update)});
- art.addEventListener('pointerleave',reset);
- const observer=new IntersectionObserver(entries=>{visible=entries[0].isIntersecting&&!document.hidden;hero.dataset.artActive=String(visible);if(!visible)reset()},{threshold:0});observer.observe(hero);
- document.addEventListener('visibilitychange',()=>{visible=!document.hidden&&hero.getBoundingClientRect().bottom>0&&hero.getBoundingClientRect().top<innerHeight;hero.dataset.artActive=String(visible);if(!visible)reset()});
- reduced.addEventListener('change',()=>{if(reduced.matches)reset()});
-})();
-
-// WhatsApp preview: local draft only; no number, network request, or send action.
-(()=>{
- const button=document.querySelector('#whatsappButton');
- const dialog=document.querySelector('#whatsappDialog');
- const draft=document.querySelector('#waDraft');
- if(!button||!dialog||!draft)return;
- button.addEventListener('click',()=>dialog.showModal());
- dialog.querySelectorAll('[data-wa-message]').forEach(choice=>choice.addEventListener('click',()=>{draft.value=choice.dataset.waMessage;draft.focus()}));
-})();
-
-// Category arrows remain visible while the list can scroll horizontally.
 const categoryPrev=document.querySelector('#categoryPrev');
 const categoryNext=document.querySelector('#categoryNext');
 function updateCategoryArrows(){const max=filters.scrollWidth-filters.clientWidth;categoryPrev.disabled=filters.scrollLeft<2;categoryNext.disabled=filters.scrollLeft>max-2||max<2}
@@ -56,16 +47,12 @@ filters.addEventListener('scroll',updateCategoryArrows,{passive:true});
 window.addEventListener('resize',updateCategoryArrows);
 requestAnimationFrame(updateCategoryArrows);
 
+// Pointer motion stays on the decorative pizza; text and controls remain still.
+(()=>{const hero=document.querySelector('.hero');const art=document.querySelector('.hero-art');if(!hero||!art)return;const reduced=matchMedia('(prefers-reduced-motion: reduce)');const fine=matchMedia('(hover: hover) and (pointer: fine)');let visible=true,frame=0,targetX=0,targetY=0;const reset=()=>{targetX=targetY=0;art.style.setProperty('--move-x','0px');art.style.setProperty('--move-y','0px');art.style.setProperty('--tilt-x','0deg');art.style.setProperty('--tilt-y','0deg')};const update=()=>{frame=0;if(!visible||reduced.matches||!fine.matches)return reset();art.style.setProperty('--move-x',`${(targetX*24).toFixed(1)}px`);art.style.setProperty('--move-y',`${(targetY*20).toFixed(1)}px`);art.style.setProperty('--tilt-x',`${(-targetY*9).toFixed(1)}deg`);art.style.setProperty('--tilt-y',`${(targetX*9).toFixed(1)}deg`)};art.addEventListener('pointermove',event=>{if(!visible||reduced.matches||!fine.matches)return;const rect=art.getBoundingClientRect();targetX=Math.max(-1,Math.min(1,((event.clientX-rect.left)/rect.width-.5)*2));targetY=Math.max(-1,Math.min(1,((event.clientY-rect.top)/rect.height-.5)*2));if(!frame)frame=requestAnimationFrame(update)});art.addEventListener('pointerleave',reset);const observer=new IntersectionObserver(entries=>{visible=entries[0].isIntersecting&&!document.hidden;hero.dataset.artActive=String(visible);if(!visible)reset()},{threshold:0});observer.observe(hero);document.addEventListener('visibilitychange',()=>{visible=!document.hidden&&hero.getBoundingClientRect().bottom>0&&hero.getBoundingClientRect().top<innerHeight;hero.dataset.artActive=String(visible);if(!visible)reset()});reduced.addEventListener('change',()=>{if(reduced.matches)reset()})})();
+
+// WhatsApp preview: local draft only; no number, network request, or send action.
+(()=>{const button=document.querySelector('#whatsappButton');const dialog=document.querySelector('#whatsappDialog');const draft=document.querySelector('#waDraft');if(!button||!dialog||!draft)return;button.addEventListener('click',()=>dialog.showModal());dialog.querySelectorAll('[data-wa-message]').forEach(choice=>choice.addEventListener('click',()=>{draft.value=choice.dataset.waMessage;draft.focus()}))})();
 // Call is a local preview until the client supplies a real phone number.
 document.querySelectorAll('.call-trigger').forEach(button=>button.addEventListener('click',()=>document.querySelector('#callDialog').showModal()));
-
 // Pause the category marquee outside the viewport or when the tab is hidden.
-(()=>{
- const ticker=document.querySelector('.ticker');
- if(!ticker)return;
- let inView=false;
- const sync=()=>{ticker.dataset.visible=String(inView&&!document.hidden)};
- const observer=new IntersectionObserver(entries=>{inView=entries[0].isIntersecting;sync()},{threshold:0});
- observer.observe(ticker);
- document.addEventListener('visibilitychange',sync);
-})();
+(()=>{const ticker=document.querySelector('.ticker');if(!ticker)return;let inView=false;const sync=()=>{ticker.dataset.visible=String(inView&&!document.hidden)};const observer=new IntersectionObserver(entries=>{inView=entries[0].isIntersecting;sync()},{threshold:0});observer.observe(ticker);document.addEventListener('visibilitychange',sync)})();

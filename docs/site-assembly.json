@@ -195,7 +195,7 @@
             {
               "name": "section.body",
               "status": "authored",
-              "value": "78 de produse și variante, cu titluri roșu-portocaliu, categorii încadrate și săgeți de derulare."
+              "value": "80 de produse și variante, cu configurator pentru pizza, paste și shaorma; prețurile sunt în curs de confirmare."
             },
             {
               "name": "section.heading",
@@ -205,7 +205,7 @@
             {
               "name": "features.items",
               "status": "authored",
-              "value": "78 de poziții în menu.json: 55 din documente, 15 variante pizza 50 cm propuse, 3 supe cremă și 5 băuturi adăugate ulterior."
+              "value": "80 de produse și variante în menu.json, inclusiv două variante de cartofi; pizza, pastele și shaorma au opțiuni configurabile."
             },
             {
               "name": "menu.copyCorrection",
@@ -215,7 +215,7 @@
             {
               "name": "menu.editorialStatus",
               "status": "authored",
-              "value": "Denumirile inițiale au fost revizuite ortografic; cele cinci băuturi noi folosesc ortografia mărcilor Heineken și Stella Artois. Cantitățile din documentele sursă nu au fost modificate."
+              "value": "Denumirile și descrierile meniului au fost revizuite; noile opțiuni de extra au fost transcrise cu diacritice și ortografie corectă."
             }
           ],
           "authoredSlots": [
@@ -238,6 +238,116 @@
           "integration": {
             "stylesheet": "rail-components.css",
             "rootAttribute": "data-rail-section=\"menu\"",
+            "slotAttribute": "data-rail-slot",
+            "component": "component.section.features-grid.v1",
+            "framework": "Adapt this semantic markup in the existing stack; do not replace established components."
+          },
+          "notes": []
+        },
+        {
+          "id": "sauces",
+          "role": "sauce-grid",
+          "componentId": "component.section.features-grid.v1",
+          "componentStatus": "implemented-unverified",
+          "variantId": "balanced",
+          "compositionId": null,
+          "compositionStatus": "selected",
+          "compositionVersion": null,
+          "compositionParams": {
+            "columns": 3.272
+          },
+          "componentParams": {},
+          "responsive": "Cards stack in source order at narrow widths.",
+          "componentFallback": "Plain article list remains semantic.",
+          "slots": [
+            {
+              "name": "section.heading",
+              "status": "authored",
+              "value": "Sosuri pentru orice poftă."
+            },
+            {
+              "name": "section.body",
+              "status": "authored",
+              "value": "13 sosuri în grilă proprie; aceleași opțiuni sunt disponibile la configurarea shaormei."
+            },
+            {
+              "name": "features.items",
+              "status": "authored",
+              "value": "13 sosuri în grilă proprie; aceleași opțiuni sunt disponibile la configurarea shaormei."
+            }
+          ],
+          "authoredSlots": [
+            "section.heading",
+            "section.body",
+            "features.items"
+          ],
+          "missing": [
+            {
+              "slot": "features.items",
+              "label": "feature items"
+            }
+          ],
+          "tokens": "manifest.designTokens / brand-signature.css",
+          "effects": [],
+          "unmountedEffectTargets": [],
+          "integration": {
+            "stylesheet": "rail-components.css",
+            "rootAttribute": "data-rail-section=\"sauces\"",
+            "slotAttribute": "data-rail-slot",
+            "component": "component.section.features-grid.v1",
+            "framework": "Adapt this semantic markup in the existing stack; do not replace established components."
+          },
+          "notes": []
+        },
+        {
+          "id": "fries",
+          "role": "fries-grid",
+          "componentId": "component.section.features-grid.v1",
+          "componentStatus": "implemented-unverified",
+          "variantId": "balanced",
+          "compositionId": null,
+          "compositionStatus": "selected",
+          "compositionVersion": null,
+          "compositionParams": {
+            "columns": 3.272
+          },
+          "componentParams": {},
+          "responsive": "Cards stack in source order at narrow widths.",
+          "componentFallback": "Plain article list remains semantic.",
+          "slots": [
+            {
+              "name": "section.heading",
+              "status": "authored",
+              "value": "Cartofi cum îți plac."
+            },
+            {
+              "name": "section.body",
+              "status": "authored",
+              "value": "Cartofi prăjiți simpli și cartofi prăjiți cu usturoi, parmezan și pătrunjel."
+            },
+            {
+              "name": "features.items",
+              "status": "authored",
+              "value": "Cartofi prăjiți simpli și cartofi prăjiți cu usturoi, parmezan și pătrunjel."
+            }
+          ],
+          "authoredSlots": [
+            "section.heading",
+            "section.body",
+            "features.items"
+          ],
+          "missing": [
+            {
+              "slot": "features.items",
+              "label": "feature items"
+            }
+          ],
+          "tokens": "manifest.designTokens / brand-signature.css",
+          "effects": [],
+          "unmountedEffectTargets": [],
+          "integration": {
+            "stylesheet": "rail-components.css",
+            "rootAttribute": "data-rail-section=\"fries\"",
             "slotAttribute": "data-rail-slot",
             "component": "component.section.features-grid.v1",
             "framework": "Adapt this semantic markup in the existing stack; do not replace established components."
@@ -382,6 +492,65 @@
           "notes": []
         }
       ]
+    },
+    {
+      "path": "/404",
+      "missingPageContent": [
+        "meta description"
+      ],
+      "sections": [
+        {
+          "id": "not-found",
+          "role": "error",
+          "componentId": "component.section.story.v1",
+          "componentStatus": "implemented-unverified",
+          "variantId": "quiet",
+          "compositionId": null,
+          "compositionStatus": null,
+          "compositionVersion": null,
+          "compositionParams": {},
+          "componentParams": {},
+          "responsive": "Reading order is heading, body, action, then media.",
+          "componentFallback": "Text and real link remain without image.",
+          "slots": [
+            {
+              "name": "section.heading",
+              "status": "authored",
+              "value": "Pofta a luat-o pe alt drum."
+            },
+            {
+              "name": "section.body",
+              "status": "authored",
+              "value": "Pagina pe care o cauți nu există sau s-a mutat."
+            },
+            {
+              "name": "button.primary",
+              "status": "authored",
+              "value": {
+                "label": "Înapoi acasă",
+                "href": "/MXMPIZZA/"
+              }
+            }
+          ],
+          "authoredSlots": [
+            "section.heading",
+            "section.body",
+            "button.primary"
+          ],
+          "missing": [],
+          "tokens": "manifest.designTokens / brand-signature.css",
+          "effects": [],
+          "unmountedEffectTargets": [],
+          "integration": {
+            "stylesheet": "rail-components.css",
+            "rootAttribute": "data-rail-section=\"not-found\"",
+            "slotAttribute": "data-rail-slot",
+            "component": "component.section.story.v1",
+            "framework": "Adapt this semantic markup in the existing stack; do not replace established components."
+          },
+          "notes": []
+        }
+      ]
     }
   ],
   "selectedComponents": [
@@ -398,10 +567,10 @@
       "background": "#10100f",
       "surface": "#1a1a17",
       "text": "#f3f0e7",
-      "accent": "#ef432e",
+      "accent": "#c7142c",
       "onAccent": "#ffffff",
       "darkSurface": "#10100f",
-      "accentLight": "#ffc970"
+      "accentLight": "#ee324b"
     },
     "typography": {
       "baseSizePx": 17,
@@ -489,7 +658,7 @@
     }
   ],
   "integration": {
-    "pageAttribute": null,
+    "pageAttribute": "data-rail-page on <html>",
     "componentCss": "rail-components.css",
     "effects": "rail-effects-init.mjs",
     "content": "Explicit placeholders represent missing authored content; this is not a finished website.",

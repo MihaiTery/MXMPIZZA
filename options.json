@@ -1,0 +1,252 @@
+{
+  "pizzaExtras": [
+    {
+      "id": "salam-dulce",
+      "name": "Salam dulce",
+      "price": null,
+      "available": null
+    },
+    {
+      "id": "salam-picant",
+      "name": "Salam picant",
+      "price": null,
+      "available": null
+    },
+    {
+      "id": "ton",
+      "name": "Ton",
+      "price": null,
+      "available": null
+    },
+    {
+      "id": "carnati",
+      "name": "Cârnați",
+      "price": null,
+      "available": null
+    },
+    {
+      "id": "bacon",
+      "name": "Bacon",
+      "price": null,
+      "available": null
+    },
+    {
+      "id": "prosciutto-cotto",
+      "name": "Prosciutto cotto",
+      "price": null,
+      "available": null
+    },
+    {
+      "id": "pui",
+      "name": "Pui",
+      "price": null,
+      "available": null
+    },
+    {
+      "id": "porumb",
+      "name": "Porumb",
+      "price": null,
+      "available": null
+    },
+    {
+      "id": "ceapa",
+      "name": "Ceapă",
+      "price": null,
+      "available": null
+    },
+    {
+      "id": "ardei-capia",
+      "name": "Ardei capia",
+      "price": null,
+      "available": null
+    },
+    {
+      "id": "jalapeno",
+      "name": "Jalapeño",
+      "price": null,
+      "available": null
+    },
+    {
+      "id": "mozzarella",
+      "name": "Mozzarella",
+      "price": null,
+      "available": null
+    },
+    {
+      "id": "ou",
+      "name": "Ou",
+      "price": null,
+      "available": null
+    },
+    {
+      "id": "sos-rosii-pizza",
+      "name": "Sos de roșii pentru pizza",
+      "price": null,
+      "available": null
+    },
+    {
+      "id": "gorgonzola",
+      "name": "Gorgonzola",
+      "price": null,
+      "available": null
+    },
+    {
+      "id": "brie",
+      "name": "Brie",
+      "price": null,
+      "available": null
+    },
+    {
+      "id": "parmezan",
+      "name": "Parmezan",
+      "price": null,
+      "available": null
+    },
+    {
+      "id": "masline",
+      "name": "Măsline",
+      "price": null,
+      "available": null
+    },
+    {
+      "id": "ciuperci",
+      "name": "Ciuperci",
+      "price": null,
+      "available": null
+    }
+  ],
+  "pastaShapes": [
+    {
+      "id": "penne",
+      "name": "Penne",
+      "price": null,
+      "available": null
+    },
+    {
+      "id": "spaghete",
+      "name": "Spaghete",
+      "price": null,
+      "available": null
+    }
+  ],
+  "pastaExtras": [
+    {
+      "id": "extra-sos",
+      "name": "Extra sos",
+      "price": null,
+      "available": null
+    }
+  ],
+  "shawarmaExtras": [
+    {
+      "id": "carne-pui",
+      "name": "Extra carne de pui",
+      "price": null,
+      "available": null
+    },
+    {
+      "id": "carne-vita-berbecut",
+      "name": "Extra carne de vită și berbecuț",
+      "price": null,
+      "available": null
+    }
+  ],
+  "sauces": [
+    {
+      "id": "ketchup-dulce",
+      "name": "Ketchup dulce",
+      "price": null,
+      "available": null
+    },
+    {
+      "id": "ketchup-picant",
+      "name": "Ketchup picant",
+      "price": null,
+      "available": null
+    },
+    {
+      "id": "maioneza-simpla",
+      "name": "Maioneză simplă",
+      "price": null,
+      "available": null
+    },
+    {
+      "id": "maioneza-usturoi",
+      "name": "Maioneză cu usturoi",
+      "price": null,
+      "available": null
+    },
+    {
+      "id": "anatolia",
+      "name": "Sos Anatolia",
+      "price": null,
+      "available": null
+    },
+    {
+      "id": "sfecla",
+      "name": "Sos de sfeclă",
+      "price": null,
+      "available": null
+    },
+    {
+      "id": "tzatziki",
+      "name": "Tzatziki",
+      "price": null,
+      "available": null
+    },
+    {
+      "id": "masline",
+      "name": "Sos de măsline",
+      "price": null,
+      "available": null
+    },
+    {
+      "id": "harissa",
+      "name": "Harissa",
+      "price": null,
+      "available": null
+    },
+    {
+      "id": "rodie",
+      "name": "Sos de rodie",
+      "price": null,
+      "available": null
+    },
+    {
+      "id": "hummus",
+      "name": "Sos hummus",
+      "price": null,
+      "available": null
+    },
+    {
+      "id": "rosii-dulce",
+      "name": "Sos de roșii dulce",
+      "price": null,
+      "available": null
+    },
+    {
+      "id": "rosii-picant",
+      "name": "Sos de roșii picant",
+      "price": null,
+      "available": null
+    }
+  ],
+  "rules": {
+    "pizzaExtras": {
+      "min": 0
+    },
+    "pastaShapes": {
+      "min": 1,
+      "max": 1
+    },
+    "pastaExtras": {
+      "min": 0
+    },
+    "shawarmaExtras": {
+      "min": 0
+    },
+    "shawarmaSauces": {
+      "min": 1
+    }
+  }
+}

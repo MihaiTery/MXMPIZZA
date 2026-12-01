@@ -49,5 +49,11 @@ new_drinks=[
  {'id':'drink-ursus','category':'bauturi','name':'Ursus 0,33 l','description':'','price':None,'available':None,'source':'client'}
 ]
 items.extend(new_drinks)
+fries=[
+ {'id':'fries-plain','category':'cartofi','name':'Cartofi prăjiți simpli','description':'Cartofi prăjiți simpli.','price':None,'available':None,'source':'client'},
+ {'id':'fries-garlic','category':'cartofi','name':'Cartofi prăjiți cu usturoi, parmezan și pătrunjel','description':'Cartofi prăjiți cu usturoi, parmezan și pătrunjel.','price':None,'available':None,'source':'client'}
+]
+fries_at=next(i for i,x in enumerate(items) if x['category']=='paste')
+items[fries_at:fries_at]=fries
 (root/'menu.json').write_text(json.dumps(items,ensure_ascii=False,indent=2)+'\n')
 print(len(items))
