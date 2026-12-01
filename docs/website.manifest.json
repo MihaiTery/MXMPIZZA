@@ -783,6 +783,11 @@
               "name": "menu.pizza50Badge",
               "status": "authored",
               "value": "Fără eticheta „Variantă propusă”; denumirile produselor au fost revizuite."
+            },
+            {
+              "name": "menu.baclavaNaming",
+              "status": "authored",
+              "value": "Cele trei deserturi folosesc denumirea Baclava, fără diacritică."
             }
           ],
           "responsive": {

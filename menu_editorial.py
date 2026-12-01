@@ -18,7 +18,7 @@ NAMES = {
  'p34':'Paste arrabbiata','p35':'Paste amatriciana','p36':'Paste carbonara',
  'p37':'Paste cu pui și ciuperci','p38':'Paste quattro formaggi',
  'p39':'Salată bulgărească','p40':'Salată cu ton','p41':'Salată Caesar','p42':'Salată de vară',
- 'p43':'Baclavă cu ciocolată','p44':'Baclavă clasică','p45':'Baclavă cu cireșe',
+ 'p43':'Baclava cu ciocolată','p44':'Baclava clasică','p45':'Baclava cu cireșe',
  'p46':'Lava Cake','p47':'Cheesecake','p48':'Tiramisu',
  'p49':'Coca-Cola','p50':'Fanta','p51':'Sprite','p52':'Schweppes Mandarine',
  'p53':'Schweppes Bitter Lemon','p54':'Apă plată','p55':'Apă minerală',

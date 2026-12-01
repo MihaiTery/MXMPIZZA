@@ -61,6 +61,8 @@ Eticheta vizibilă „Variantă propusă” a fost eliminată din toate cele 15 
 
 ## Revizie editorială meniu
 
+Denumirile celor trei deserturi folosesc „Baclava”, conform preferinței clientului.
+
 `menu_editorial.py` conține corecturile ortografice pentru toate cele 55 de produse din documente. Generatorul aplică aceste corecturi înainte de a crea cele 15 variante pizza de 50 cm. Cele trei supe rămân conform rețetelor furnizate ulterior. Cantitățile și totalurile din documentele originale nu au fost recalculate; la Pizza Quattro Stagioni documentul notează „ciuperci 20” fără unitate, afișată ca „cantitate de confirmat”.
 
 Băuturile adăugate ulterior: Fresh de portocale, Ayran, Heineken 0,33 l, Stella Artois 0,33 l și Ursus 0,33 l. Prețurile și disponibilitatea sunt încă neconfirmate.
