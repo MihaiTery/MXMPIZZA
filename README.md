@@ -55,6 +55,10 @@ Pe mobil, apelul și WhatsApp sunt unul lângă altul la baza ecranului, iar co�
 
 Denumirea „Paste cu pui și ciuperci” este corectată în generator și în catalogul public.
 
+## Etichete pizza 50 cm și denumiri
+
+Eticheta vizibilă „Variantă propusă” a fost eliminată din toate cele 15 variante de pizza de 50 cm, atât din catalog, cât și din generator. Denumirile celor 80 de produse și ale opțiunilor din `options.json` au fost revizuite; nu au fost identificate alte greșeli ortografice certe. Prețurile, gramajele specifice de 50 cm și disponibilitatea rămân neconfirmate. Verificarea vizuală rămâne pending pentru owner.
+
 ## Revizie editorială meniu
 
 `menu_editorial.py` conține corecturile ortografice pentru toate cele 55 de produse din documente. Generatorul aplică aceste corecturi înainte de a crea cele 15 variante pizza de 50 cm. Cele trei supe rămân conform rețetelor furnizate ulterior. Cantitățile și totalurile din documentele originale nu au fost recalculate; la Pizza Quattro Stagioni documentul notează „ciuperci 20” fără unitate, afișată ca „cantitate de confirmat”.

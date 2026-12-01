@@ -31,7 +31,7 @@ items=[polish_item(item) for item in items]
 pizza50=[]
 for n, item in enumerate((x for x in items if x['category']=='pizza'), 1):
  ingredients=pizza_50_description(item['description'])
- pizza50.append({'id':f'p50-{n:02d}','category':'pizza50','name':item['name']+' 50 cm','description':ingredients,'price':None,'available':None,'mock':True,'badge':'Variantă propusă'})
+ pizza50.append({'id':f'p50-{n:02d}','category':'pizza50','name':item['name']+' 50 cm','description':ingredients,'price':None,'available':None,'source':'client-request'})
 soups=[
  {'id':'soup-01','category':'supe','name':'Supă cremă de roșii','description':'Ingrediente: usturoi, ceapă, pulpă de roșii, busuioc, ulei de măsline, sare, piper și crutoane.','price':None,'available':None,'source':'client'},
  {'id':'soup-02','category':'supe','name':'Supă cremă de ciuperci','description':'Ingrediente: ceapă, ulei de măsline, unt, ciuperci champignon, hribi, nucșoară, Gran Cucina, crutoane, sare și piper alb.','price':None,'available':None,'source':'client'},

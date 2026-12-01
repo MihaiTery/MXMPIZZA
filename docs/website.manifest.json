@@ -778,6 +778,11 @@
               "name": "menu.editorialStatus",
               "status": "authored",
               "value": "Denumirile și descrierile meniului au fost revizuite; noile opțiuni de extra au fost transcrise cu diacritice și ortografie corectă."
+            },
+            {
+              "name": "menu.pizza50Badge",
+              "status": "authored",
+              "value": "Fără eticheta „Variantă propusă”; denumirile produselor au fost revizuite."
             }
           ],
           "responsive": {
