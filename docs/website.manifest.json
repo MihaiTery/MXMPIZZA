@@ -788,6 +788,11 @@
               "name": "menu.baclavaNaming",
               "status": "authored",
               "value": "Cele trei deserturi folosesc denumirea Baclava, fără diacritică."
+            },
+            {
+              "name": "menu.pizzaSizes",
+              "status": "authored",
+              "value": "Cele 15 pizza de 32 cm și cele 15 variante de 50 cm afișează dimensiunea în denumire."
             }
           ],
           "responsive": {
@@ -1045,6 +1050,11 @@
               "name": "section.body",
               "status": "authored",
               "value": "Catalog complet configurabil, demonstrativ."
+            },
+            {
+              "name": "menu.pizzaSizes",
+              "status": "authored",
+              "value": "Cele 15 pizza de 32 cm și cele 15 variante de 50 cm afișează dimensiunea în denumire."
             }
           ],
           "responsive": {

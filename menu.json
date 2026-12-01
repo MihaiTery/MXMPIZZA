@@ -2,7 +2,7 @@
   {
     "id": "p01",
     "category": "pizza",
-    "name": "Pizza Margherita",
+    "name": "Pizza Margherita 32 cm",
     "description": "Ingrediente: aluat 320 g, mozzarella 150 g, sos de pizza 50 g, busuioc 20 g, ulei de măsline. Total: 500 g.",
     "price": null,
     "available": null
@@ -10,7 +10,7 @@
   {
     "id": "p02",
     "category": "pizza",
-    "name": "Pizza Prosciutto Cotto",
+    "name": "Pizza Prosciutto Cotto 32 cm",
     "description": "Ingrediente: aluat 320 g, mozzarella 100 g, sos de pizza 50 g, șuncă 100 g, busuioc, ulei de măsline. Total: 550 g.",
     "price": null,
     "available": null
@@ -18,7 +18,7 @@
   {
     "id": "p03",
     "category": "pizza",
-    "name": "Pizza Prosciutto e Funghi",
+    "name": "Pizza Prosciutto e Funghi 32 cm",
     "description": "Ingrediente: aluat 320 g, mozzarella 100 g, sos de pizza 50 g, șuncă 100 g, ciuperci 50 g, busuioc, ulei de măsline. Total: 580 g.",
     "price": null,
     "available": null
@@ -26,7 +26,7 @@
   {
     "id": "p04",
     "category": "pizza",
-    "name": "Pizza Quattro Stagioni",
+    "name": "Pizza Quattro Stagioni 32 cm",
     "description": "Ingrediente: aluat 320 g, mozzarella 100 g, sos de pizza 50 g, salam 50 g, șuncă 50 g, ciuperci (cantitate de confirmat), măsline 15 g, busuioc, ulei de măsline. Total: 680 g.",
     "price": null,
     "available": null
@@ -34,7 +34,7 @@
   {
     "id": "p05",
     "category": "pizza",
-    "name": "Pizza Capricciosa",
+    "name": "Pizza Capricciosa 32 cm",
     "description": "Ingrediente: aluat 320 g, mozzarella 100 g, sos de pizza 50 g, șuncă 50 g, ciuperci 50 g, măsline 30 g, ardei capia 30 g, busuioc, ulei de măsline. Total: 630 g.",
     "price": null,
     "available": null
@@ -42,7 +42,7 @@
   {
     "id": "p06",
     "category": "pizza",
-    "name": "Pizza Salami",
+    "name": "Pizza Salami 32 cm",
     "description": "Ingrediente: aluat 320 g, mozzarella 100 g, sos de pizza 50 g, salam napoli 100 g, busuioc, ulei de măsline. Total: 550 g.",
     "price": null,
     "available": null
@@ -50,7 +50,7 @@
   {
     "id": "p07",
     "category": "pizza",
-    "name": "Pizza Diavola",
+    "name": "Pizza Diavola 32 cm",
     "description": "Ingrediente: aluat 320 g, mozzarella 100 g, sos de pizza 50 g, salam picant ventricina 100 g, jalapeño 50 g, busuioc, ulei de măsline. Total: 630 g.",
     "price": null,
     "available": null
@@ -58,7 +58,7 @@
   {
     "id": "p08",
     "category": "pizza",
-    "name": "Pizza Quattro Formaggi",
+    "name": "Pizza Quattro Formaggi 32 cm",
     "description": "Ingrediente: aluat 320 g, mozzarella 150 g, gorgonzola 50 g, parmezan 30 g, emmentaler 50 g, busuioc, ulei de măsline. Total: 600 g.",
     "price": null,
     "available": null
@@ -66,7 +66,7 @@
   {
     "id": "p09",
     "category": "pizza",
-    "name": "Pizza Hot Cheese",
+    "name": "Pizza Hot Cheese 32 cm",
     "description": "Ingrediente: aluat 320 g, mozzarella 150 g, gorgonzola 50 g, parmezan 30 g, jalapeño 30 g, busuioc, ulei de măsline. Total: 580 g.",
     "price": null,
     "available": null
@@ -74,7 +74,7 @@
   {
     "id": "p10",
     "category": "pizza",
-    "name": "Pizza Carnivora",
+    "name": "Pizza Carnivora 32 cm",
     "description": "Ingrediente: aluat 320 g, mozzarella 100 g, sos de pizza 50 g, șuncă 50 g, salam napoli 50 g, bacon 50 g, cârnați 50 g, busuioc, ulei de măsline. Total: 680 g.",
     "price": null,
     "available": null
@@ -82,7 +82,7 @@
   {
     "id": "p11",
     "category": "pizza",
-    "name": "Pizza Tonno e Cipolla",
+    "name": "Pizza Tonno e Cipolla 32 cm",
     "description": "Ingrediente: aluat 320 g, mozzarella 100 g, sos de pizza 50 g, ton 70 g, ceapă roșie 50 g, măsline 50 g, busuioc, ulei de măsline. Total: 630 g.",
     "price": null,
     "available": null
@@ -90,7 +90,7 @@
   {
     "id": "p12",
     "category": "pizza",
-    "name": "Pizza Miky's",
+    "name": "Pizza Miky's 32 cm",
     "description": "Ingrediente: aluat 320 g, mozzarella 100 g, sos de pizza 50 g, cârnați 50 g, bacon 70 g, porumb 20 g, ceapă roșie 20 g, ardei capia 20 g, busuioc, ulei de măsline. Total: 650 g.",
     "price": null,
     "available": null
@@ -98,7 +98,7 @@
   {
     "id": "p13",
     "category": "pizza",
-    "name": "Pizza Carbonara",
+    "name": "Pizza Carbonara 32 cm",
     "description": "Ingrediente: aluat 320 g, mozzarella 100 g, sos alb 50 g, bacon 100 g, ou 30 g, parmezan 20 g, busuioc, ulei de măsline. Total: 620 g.",
     "price": null,
     "available": null
@@ -106,7 +106,7 @@
   {
     "id": "p14",
     "category": "pizza",
-    "name": "Pizza Pollo",
+    "name": "Pizza Pollo 32 cm",
     "description": "Ingrediente: aluat 320 g, mozzarella 100 g, sos de pizza 50 g, piept de pui 100 g, porumb 20 g, măsline 50 g, busuioc, ulei de măsline. Total: 630 g.",
     "price": null,
     "available": null
@@ -114,7 +114,7 @@
   {
     "id": "p15",
     "category": "pizza",
-    "name": "Pizza vegetariană",
+    "name": "Pizza vegetariană 32 cm",
     "description": "Ingrediente: aluat 320 g, mozzarella 100 g, sos de pizza 50 g, ciuperci 50 g, măsline 50 g, ceapă roșie 20 g, ardei capia 20 g, porumb 20 g, busuioc, ulei de măsline. Total: 630 g.",
     "price": null,
     "available": null

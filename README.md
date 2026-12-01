@@ -55,7 +55,10 @@ Pe mobil, apelul și WhatsApp sunt unul lângă altul la baza ecranului, iar co�
 
 Denumirea „Paste cu pui și ciuperci” este corectată în generator și în catalogul public.
 
-## Etichete pizza 50 cm și denumiri
+## Dimensiuni pizza și denumiri
+
+Toate cele 15 pizza de 32 cm afișează „32 cm” în denumire; variantele de 50 cm păstrează „50 cm”. Generatorul derivă denumirile de 50 cm înainte să adauge dimensiunea de 32 cm.
+
 
 Eticheta vizibilă „Variantă propusă” a fost eliminată din toate cele 15 variante de pizza de 50 cm, atât din catalog, cât și din generator. Denumirile celor 80 de produse și ale opțiunilor din `options.json` au fost revizuite; nu au fost identificate alte greșeli ortografice certe. Prețurile, gramajele specifice de 50 cm și disponibilitatea rămân neconfirmate. Verificarea vizuală rămâne pending pentru owner.
 
