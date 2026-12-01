@@ -14,6 +14,15 @@ Site static în limba română pentru meniul MXM PIZZA. Deschide-l printr-un ser
 
 `docs/website.manifest.json` este Site Blueprint-ul. `docs/site-assembly.json` păstrează consultarea contractului de componente. Direcția hero și toate verificările rămân **pending**. Implementarea nu a fost verificată vizual, funcțional sau pe dispozitive, conform boundary-ului skill-ului BrandForge. Ownerul va verifica pagina, catalogul, mobilul, tastatura, dialogurile și fluxul demo înainte de publicare.
 
+## Pregătire pentru comenzi reale
+
+- `meniu.html` este pagina dedicată de meniu; homepage-ul păstrează catalogul. Ambele folosesc `app.js`, `menu.json`, `options.json` și același coș demonstrativ.
+- `checkout.html` prezintă pașii viitoarei comenzi și citește coșul local. Formularul nu salvează date și nu poate plasa comenzi.
+- `restaurant.html` este un panou demonstrativ cu o comandă fictivă. Acceptarea, refuzul și apelul sunt simulări în memoria paginii; nu există autentificare sau alertă de rezervă.
+- `status.html` prezintă o cronologie fictivă. Nu urmărește comenzi reale.
+- Contractul pentru viitoarea integrare Supabase și pregătirile privind datele personale sunt în `docs/pre-supabase-plan.md`.
+- Paginile și fluxurile noi așteaptă verificarea ownerului.
+
 ## Publicare GitHub Pages
 
 Workflow-ul `.github/workflows/pages.yml` publică ramura `main` prin GitHub Actions. În repo, configurează Settings → Pages → Build and deployment → Source: GitHub Actions. Pagina rămâne `noindex` și marcată preview până la confirmarea datelor comerciale.

@@ -222,12 +222,11 @@
     "sourceCoverage": "full-site",
     "sourceSections": [
       "hero nocturn",
-      "bandă de categorii în mișcare",
-      "catalog configurabil",
-      "grilă de sosuri",
-      "grilă de cartofi",
-      "pauză de brand",
-      "comandă în pregătire",
+      "catalog homepage",
+      "meniu complet",
+      "checkout demonstrativ",
+      "panou restaurant demonstrativ",
+      "status demonstrativ",
       "footer"
     ],
     "motif": "Cercul pizza, scânteia și roșul focului leagă toate secțiunile.",
@@ -273,6 +272,26 @@
         "page": "/",
         "sectionId": "footer",
         "role": "footer"
+      },
+      {
+        "page": "/meniu.html",
+        "sectionId": "menu-full",
+        "role": "catalog"
+      },
+      {
+        "page": "/checkout.html",
+        "sectionId": "checkout-preview",
+        "role": "ordering-preview"
+      },
+      {
+        "page": "/restaurant.html",
+        "sectionId": "staff-preview",
+        "role": "staff-preview"
+      },
+      {
+        "page": "/status.html",
+        "sectionId": "status-preview",
+        "role": "status-preview"
       }
     ],
     "status": "draft"
@@ -304,11 +323,11 @@
   "technologyDecision": {
     "source": "technology.selection.v1",
     "status": "decided",
-    "strategy": "new",
-    "stack": "HTML, CSS și JavaScript fără framework; menu.json și options.json; configurator și coș demonstrativ în localStorage; GitHub Pages.",
-    "rationale": "Opțiunile și selecțiile pot fi demonstrate static. Prețurile, disponibilitatea și plasarea comenzilor vor fi conectate ulterior la platforma separată.",
+    "strategy": "preserve",
+    "stack": "HTML, CSS și JavaScript fără framework; două pagini de catalog cu sursă comună, coș demonstrativ în localStorage, fluxuri statice pentru checkout, restaurant și status; GitHub Pages.",
+    "rationale": "Paginile și contractul comenzilor sunt pregătite fără date comerciale neconfirmate. Supabase va fi conectat ulterior pentru conturi, prețuri, disponibilitate și comenzi reale.",
     "deployment": "GitHub Pages la https://mihaitery.github.io/MXMPIZZA/.",
-    "maintenance": "Produsele se actualizează în generator/menu.json; extra-urile și sosurile în options.json. Platforma separată va furniza prețuri, disponibilitate, conturi și comenzi."
+    "maintenance": "Catalogul se actualizează în generator/menu.json; opțiunile în options.json. docs/pre-supabase-plan.md descrie viitoarea integrare. Fluxurile noi sunt demonstrative."
   },
   "style": {
     "id": "style.architectural-editorial.v1",
@@ -431,9 +450,29 @@
         "path": "/",
         "title": "MXM PIZZA — poftă la orice oră",
         "description": "MXM PIZZA: meniu cu pizza, shaorma, paste, supe, sosuri și cartofi. Configurarea și coșul sunt demonstrative; comenzile online sunt în pregătire."
+      },
+      {
+        "path": "/meniu.html",
+        "title": "Meniu complet — MXM PIZZA",
+        "description": "Catalog complet configurabil, demonstrativ."
+      },
+      {
+        "path": "/checkout.html",
+        "title": "Pașii comenzii — MXM PIZZA",
+        "description": "Checkout demonstrativ, fără plasare."
+      },
+      {
+        "path": "/restaurant.html",
+        "title": "Panou restaurant — MXM PIZZA",
+        "description": "Panou demonstrativ cu date fictive."
+      },
+      {
+        "path": "/status.html",
+        "title": "Status comandă demonstrativă — MXM PIZZA",
+        "description": "Cronologie demonstrativă, fără comandă reală."
       }
     ],
-    "crawlPlan": "noindex pentru preview public; canonical către URL-ul GitHub Pages. Elimină noindex numai după confirmarea datelor comerciale și lansarea comenzilor.",
+    "crawlPlan": "Toate paginile rămân noindex până la confirmarea datelor comerciale, autentificării și comenzilor reale.",
     "structuredDataPlan": "Fără JSON-LD cu date comerciale neconfirmate.",
     "socialImage": {
       "status": "authored",
@@ -965,6 +1004,162 @@
           },
           "effectBindings": [],
           "nextSectionId": null
+        }
+      ]
+    },
+    {
+      "path": "/meniu.html",
+      "title": "Meniu complet — MXM PIZZA",
+      "metaDescription": "Catalog complet configurabil, demonstrativ.",
+      "sections": [
+        {
+          "id": "menu-full",
+          "narrativeRole": "catalog",
+          "componentId": "component.section.features-grid.v1",
+          "variantId": "balanced",
+          "compositionId": "composition.modular-grid.v1",
+          "compositionParams": {
+            "columns": 3.272
+          },
+          "compositionStatus": "selected",
+          "requestedCompositionId": null,
+          "suggestedCompositionId": null,
+          "componentParams": {},
+          "contentSlots": [
+            {
+              "name": "section.title",
+              "status": "authored",
+              "value": "Meniu complet — MXM PIZZA"
+            },
+            {
+              "name": "section.body",
+              "status": "authored",
+              "value": "Catalog complet configurabil, demonstrativ."
+            }
+          ],
+          "responsive": {
+            "mobile": "semantic single-column flow",
+            "desktop": "adapt component to content and brand signature"
+          },
+          "nextSectionId": null,
+          "effectBindings": []
+        }
+      ]
+    },
+    {
+      "path": "/checkout.html",
+      "title": "Pașii comenzii — MXM PIZZA",
+      "metaDescription": "Checkout demonstrativ, fără plasare.",
+      "sections": [
+        {
+          "id": "checkout-preview",
+          "narrativeRole": "ordering-preview",
+          "componentId": "component.section.features-grid.v1",
+          "variantId": "balanced",
+          "compositionId": "composition.modular-grid.v1",
+          "compositionParams": {
+            "columns": 3.272
+          },
+          "compositionStatus": "selected",
+          "requestedCompositionId": null,
+          "suggestedCompositionId": null,
+          "componentParams": {},
+          "contentSlots": [
+            {
+              "name": "section.title",
+              "status": "authored",
+              "value": "Pașii comenzii — MXM PIZZA"
+            },
+            {
+              "name": "section.body",
+              "status": "authored",
+              "value": "Checkout demonstrativ, fără plasare."
+            }
+          ],
+          "responsive": {
+            "mobile": "semantic single-column flow",
+            "desktop": "adapt component to content and brand signature"
+          },
+          "nextSectionId": null,
+          "effectBindings": []
+        }
+      ]
+    },
+    {
+      "path": "/restaurant.html",
+      "title": "Panou restaurant — MXM PIZZA",
+      "metaDescription": "Panou demonstrativ cu date fictive.",
+      "sections": [
+        {
+          "id": "staff-preview",
+          "narrativeRole": "staff-preview",
+          "componentId": "component.section.features-grid.v1",
+          "variantId": "balanced",
+          "compositionId": "composition.modular-grid.v1",
+          "compositionParams": {
+            "columns": 3.272
+          },
+          "compositionStatus": "selected",
+          "requestedCompositionId": null,
+          "suggestedCompositionId": null,
+          "componentParams": {},
+          "contentSlots": [
+            {
+              "name": "section.title",
+              "status": "authored",
+              "value": "Panou restaurant — MXM PIZZA"
+            },
+            {
+              "name": "section.body",
+              "status": "authored",
+              "value": "Panou demonstrativ cu date fictive."
+            }
+          ],
+          "responsive": {
+            "mobile": "semantic single-column flow",
+            "desktop": "adapt component to content and brand signature"
+          },
+          "nextSectionId": null,
+          "effectBindings": []
+        }
+      ]
+    },
+    {
+      "path": "/status.html",
+      "title": "Status comandă demonstrativă — MXM PIZZA",
+      "metaDescription": "Cronologie demonstrativă, fără comandă reală.",
+      "sections": [
+        {
+          "id": "status-preview",
+          "narrativeRole": "status-preview",
+          "componentId": "component.section.features-grid.v1",
+          "variantId": "balanced",
+          "compositionId": "composition.modular-grid.v1",
+          "compositionParams": {
+            "columns": 3.272
+          },
+          "compositionStatus": "selected",
+          "requestedCompositionId": null,
+          "suggestedCompositionId": null,
+          "componentParams": {},
+          "contentSlots": [
+            {
+              "name": "section.title",
+              "status": "authored",
+              "value": "Status comandă demonstrativă — MXM PIZZA"
+            },
+            {
+              "name": "section.body",
+              "status": "authored",
+              "value": "Cronologie demonstrativă, fără comandă reală."
+            }
+          ],
+          "responsive": {
+            "mobile": "semantic single-column flow",
+            "desktop": "adapt component to content and brand signature"
+          },
+          "nextSectionId": null,
+          "effectBindings": []
         }
       ]
     }
