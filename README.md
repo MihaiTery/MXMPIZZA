@@ -55,6 +55,10 @@ Pe mobil, apelul și WhatsApp sunt unul lângă altul la baza ecranului, iar co�
 
 Denumirea „Paste cu pui și ciuperci” este corectată în generator și în catalogul public.
 
+## Cardurile produselor
+
+Numele categoriei nu mai apare pe cardurile produselor din meniul de pe homepage și din pagina dedicată. Filtrele de categorii rămân disponibile. Verificarea vizuală rămâne pending pentru owner.
+
 ## Dimensiuni pizza și denumiri
 
 Toate cele 15 pizza de 32 cm afișează „32 cm” în denumire; variantele de 50 cm păstrează „50 cm”. Generatorul derivă denumirile de 50 cm înainte să adauge dimensiunea de 32 cm.

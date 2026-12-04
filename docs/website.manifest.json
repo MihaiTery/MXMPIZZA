@@ -793,6 +793,11 @@
               "name": "menu.pizzaSizes",
               "status": "authored",
               "value": "Cele 15 pizza de 32 cm și cele 15 variante de 50 cm afișează dimensiunea în denumire."
+            },
+            {
+              "name": "menu.cardCategory",
+              "status": "authored",
+              "value": "Cardurile afișează numele produsului fără eticheta categoriei; filtrele de categorii rămân vizibile."
             }
           ],
           "responsive": {
@@ -1055,6 +1060,11 @@
               "name": "menu.pizzaSizes",
               "status": "authored",
               "value": "Cele 15 pizza de 32 cm și cele 15 variante de 50 cm afișează dimensiunea în denumire."
+            },
+            {
+              "name": "menu.cardCategory",
+              "status": "authored",
+              "value": "Cardurile afișează numele produsului fără eticheta categoriei; filtrele de categorii rămân vizibile."
             }
           ],
           "responsive": {
