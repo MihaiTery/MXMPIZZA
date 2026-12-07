@@ -292,6 +292,11 @@
         "page": "/status.html",
         "sectionId": "status-preview",
         "role": "status-preview"
+      },
+      {
+        "page": "/valori-nutritionale.html",
+        "sectionId": "nutrition",
+        "role": "product-information"
       }
     ],
     "status": "draft"
@@ -419,7 +424,8 @@
       "call": "Pe mobil, apelul demonstrativ este lângă WhatsApp, sub coș; pe desktop rămâne în coloana de controale fixe din dreapta jos. Nu există link tel: sau apel real.",
       "ticker": "Banda de categorii se derulează continuu în buclă; se oprește la hover, în afara ecranului, când fila este ascunsă și pentru prefers-reduced-motion.",
       "configuration": "Dialog nativ pentru opțiuni, cu câmpuri radio pentru Penne/Spaghete, bife pentru extra-uri și sosuri, mesaje de eroare accesibile și adăugare în coș doar după alegerile obligatorii.",
-      "demoNotice": "Bandă permanentă și dialog la prima vizită din sesiune, cu confirmare explicită și accesibilă prin tastatură."
+      "demoNotice": "Bandă permanentă și dialog la prima vizită din sesiune, cu confirmare explicită și accesibilă prin tastatură.",
+      "nutrition": "Linkul spre informațiile nutriționale apare lângă grilele de meniu; pagina oferă citire în PDF și acces separat pentru dispozitive fără viewer încorporat."
     }
   },
   "performanceEngineering": {
@@ -434,7 +440,7 @@
     "strategies": {
       "criticalMedia": "Logo transparent WebP încărcat prioritar în header, cu dimensiuni intrinseci; pizza este CSS și are dimensiune stabilă.",
       "javascript": "Două fișiere JSON statice și un singur script fără framework; selecțiile sunt procesate local, fără request de checkout.",
-      "loading": "Logo din footer lazy; fără autoplay.",
+      "loading": "Documentul PDF este încărcat lazy în iframe; linkul de deschidere și descărcare este disponibil imediat.",
       "data": "menu.json și options.json statice; fără backend sau prețuri simulate.",
       "animation": "Banda folosește doar transform CSS; IntersectionObserver și Page Visibility opresc animația când nu este vizibilă."
     },
@@ -471,6 +477,11 @@
         "path": "/status.html",
         "title": "Status comandă demonstrativă — MXM PIZZA",
         "description": "Cronologie demonstrativă, fără comandă reală."
+      },
+      {
+        "path": "/valori-nutritionale.html",
+        "title": "Valori nutriționale și alergeni | MXM FOOD",
+        "description": "Documentul MXM FOOD cu valori nutriționale orientative și informații despre alergeni."
       }
     ],
     "crawlPlan": "Toate paginile rămân noindex; website-ul este demonstrativ și comenzile online nu sunt active.",
@@ -1209,6 +1220,50 @@
               "name": "site.demoNotice",
               "status": "authored",
               "value": "Website demonstrativ în construcție; prețurile, disponibilitatea, comenzile, conturile, apelul și WhatsApp nu sunt active."
+            }
+          ],
+          "responsive": {
+            "mobile": "semantic single-column flow",
+            "desktop": "adapt component to content and brand signature"
+          },
+          "nextSectionId": null,
+          "effectBindings": []
+        }
+      ]
+    },
+    {
+      "path": "/valori-nutritionale.html",
+      "title": "Valori nutriționale și alergeni | MXM FOOD",
+      "metaDescription": "Documentul MXM FOOD cu valori nutriționale orientative și informații despre alergeni.",
+      "sections": [
+        {
+          "id": "nutrition",
+          "narrativeRole": "product-information",
+          "componentId": "component.section.features-grid.v1",
+          "variantId": "balanced",
+          "compositionId": "composition.modular-grid.v1",
+          "compositionParams": {
+            "columns": 3.272
+          },
+          "compositionStatus": "selected",
+          "requestedCompositionId": null,
+          "suggestedCompositionId": null,
+          "componentParams": {},
+          "contentSlots": [
+            {
+              "name": "section.title",
+              "status": "authored",
+              "value": "Valori nutriționale și alergeni"
+            },
+            {
+              "name": "section.body",
+              "status": "authored",
+              "value": "Rezumat fidel documentului furnizat, viewer PDF cu 7 pagini și link de descărcare. Valorile sunt orientative; băuturile, cartofii și extra-urile individuale nu au date separate în PDF."
+            },
+            {
+              "name": "nutrition.source",
+              "status": "authored",
+              "value": "Valori-nutritionale-si-alergeni-MXM-FOODc2.pdf"
             }
           ],
           "responsive": {

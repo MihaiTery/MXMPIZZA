@@ -85,3 +85,7 @@ Sosurile au o grilă proprie și pot fi adăugate în coșul demonstrativ. Două
 Toate paginile afișează permanent o bandă „Website demonstrativ în construcție”. La prima vizită dintr-o sesiune se deschide un dialog care explică faptul că prețurile, disponibilitatea, comenzile online, conturile, apelul și WhatsApp nu sunt active. Confirmarea este păstrată doar în `sessionStorage`. Paginile rămân `noindex`. Metadatele publice și pagina 404 sunt pregătite pentru `https://mxmfood.ro/`.
 
 GitHub Pages folosește un workflow Actions; domeniul personalizat se configurează în setările Pages, iar DNS-ul Cloudflare indică cele patru adrese A GitHub Pages; www are CNAME către mihaitery.github.io. Toate sunt DNS only. Nu se folosește fișier `CNAME` în workflow.
+
+## Valori nutriționale și alergeni
+
+`valori-nutritionale.html` prezintă documentul clientului `Valori-nutritionale-si-alergeni-MXM-FOODc2.pdf` în pagină și oferă deschidere/descărcare directă. Linkul apare lângă grilele de meniu și în footer, plus în checkout-ul demonstrativ. PDF-ul este sursa cifrelor și a matricei de alergeni; pagina rezumă doar instrucțiunile de citire. Documentul nu acoperă băuturile, cartofii sau extra-urile individuale. Site-ul rămâne noindex și demonstrativ; verificarea editorială și vizuală rămâne pending pentru owner. PDF-ul include telefonul `0319909`, în timp ce site-ul păstrează butonul de apel demonstrativ până la confirmarea separată a numărului.
