@@ -27,9 +27,9 @@ Site static în limba română pentru meniul MXM PIZZA. Deschide-l printr-un ser
 
 Workflow-ul `.github/workflows/pages.yml` publică ramura `main` prin GitHub Actions. În repo, configurează Settings → Pages → Build and deployment → Source: GitHub Actions. Pagina rămâne `noindex` și marcată preview până la confirmarea datelor comerciale.
 
-URL public: https://mihaitery.github.io/MXMPIZZA/
+Domeniu personalizat pregătit: https://mxmfood.ro/. Publicarea finală depinde de înregistrările DNS din Cloudflare și validarea HTTPS în GitHub Pages.
 
-Pagina `404.html` păstrează identitatea MXM, oferă întoarcere către homepage și meniu și folosește căi absolute sub `/MXMPIZZA/`, inclusiv pentru URL-uri necunoscute din subdirectoare. Pagina de eroare este `noindex` și nu cere JavaScript.
+Pagina `404.html` păstrează identitatea MXM, oferă întoarcere către homepage și meniu și folosește căi absolute de la rădăcina domeniului personalizat, inclusiv pentru URL-uri necunoscute din subdirectoare. Pagina de eroare este `noindex` și nu cere JavaScript.
 
 ## Hero animat
 
@@ -79,3 +79,9 @@ Băuturile adăugate ulterior: Fresh de portocale, Ayran, Heineken 0,33 l, Stell
 `options.json` conține 19 extra-uri pizza, alegerea obligatorie Penne/Spaghete pentru paste, extra sos pentru toate pastele, două extra-uri de carne pentru shaorma și 13 sosuri. La shaorma se cere cel puțin un sos; mai multe pot fi bifate. Nu există limite sau prețuri pentru extra-uri în datele furnizate, deci nu se calculează totaluri. Coșul demonstrativ păstrează separat configurațiile diferite ale aceluiași produs în `localStorage` și migrează automat coșul demonstrativ vechi.
 
 Sosurile au o grilă proprie și pot fi adăugate în coșul demonstrativ. Două variante de cartofi sunt în meniul principal și într-o grilă dedicată. Pentru comenzi reale, platforma separată trebuie să confirme prețurile, gramajele, disponibilitatea, limitele de selecție și regulile de preparare. Interfața folosește acum accent roșu. Verificarea vizuală și funcțională rămâne pending pentru owner.
+
+## Domeniu și delimitare demonstrativă
+
+Toate paginile afișează permanent o bandă „Website demonstrativ în construcție”. La prima vizită dintr-o sesiune se deschide un dialog care explică faptul că prețurile, disponibilitatea, comenzile online, conturile, apelul și WhatsApp nu sunt active. Confirmarea este păstrată doar în `sessionStorage`. Paginile rămân `noindex`. Metadatele publice și pagina 404 sunt pregătite pentru `https://mxmfood.ro/`.
+
+GitHub Pages folosește un workflow Actions; domeniul personalizat se configurează în setările Pages, iar DNS-ul Cloudflare trebuie să indice cele patru adrese A GitHub Pages. Nu se folosește fișier `CNAME` în workflow.

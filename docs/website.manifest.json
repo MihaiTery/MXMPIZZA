@@ -326,7 +326,7 @@
     "strategy": "preserve",
     "stack": "HTML, CSS și JavaScript fără framework; două pagini de catalog cu sursă comună, coș demonstrativ în localStorage, fluxuri statice pentru checkout, restaurant și status; GitHub Pages.",
     "rationale": "Paginile și contractul comenzilor sunt pregătite fără date comerciale neconfirmate. Supabase va fi conectat ulterior pentru conturi, prețuri, disponibilitate și comenzi reale.",
-    "deployment": "GitHub Pages la https://mihaitery.github.io/MXMPIZZA/.",
+    "deployment": "GitHub Pages cu domeniul personalizat mxmfood.ro; DNS Cloudflare necesar pentru activare.",
     "maintenance": "Catalogul se actualizează în generator/menu.json; opțiunile în options.json. docs/pre-supabase-plan.md descrie viitoarea integrare. Fluxurile noi sunt demonstrative."
   },
   "style": {
@@ -418,7 +418,8 @@
       "categories": "Butoane încadrate cu stare activă contrastantă; săgeți de derulare orizontală, dezactivate la capete; navigare prin tastatură și atingere.",
       "call": "Pe mobil, apelul demonstrativ este lângă WhatsApp, sub coș; pe desktop rămâne în coloana de controale fixe din dreapta jos. Nu există link tel: sau apel real.",
       "ticker": "Banda de categorii se derulează continuu în buclă; se oprește la hover, în afara ecranului, când fila este ascunsă și pentru prefers-reduced-motion.",
-      "configuration": "Dialog nativ pentru opțiuni, cu câmpuri radio pentru Penne/Spaghete, bife pentru extra-uri și sosuri, mesaje de eroare accesibile și adăugare în coș doar după alegerile obligatorii."
+      "configuration": "Dialog nativ pentru opțiuni, cu câmpuri radio pentru Penne/Spaghete, bife pentru extra-uri și sosuri, mesaje de eroare accesibile și adăugare în coș doar după alegerile obligatorii.",
+      "demoNotice": "Bandă permanentă și dialog la prima vizită din sesiune, cu confirmare explicită și accesibilă prin tastatură."
     }
   },
   "performanceEngineering": {
@@ -472,7 +473,7 @@
         "description": "Cronologie demonstrativă, fără comandă reală."
       }
     ],
-    "crawlPlan": "Toate paginile rămân noindex până la confirmarea datelor comerciale, autentificării și comenzilor reale.",
+    "crawlPlan": "Toate paginile rămân noindex; website-ul este demonstrativ și comenzile online nu sunt active.",
     "structuredDataPlan": "Fără JSON-LD cu date comerciale neconfirmate.",
     "socialImage": {
       "status": "authored",
@@ -480,7 +481,8 @@
       "url": "https://mihaitery.github.io/MXMPIZZA/assets/share.png",
       "width": 1200,
       "height": 630,
-      "alt": "MXM PIZZA — Noaptea are gust, alături de o pizza ilustrată"
+      "alt": "MXM PIZZA — Noaptea are gust, alături de o pizza ilustrată",
+      "note": "Metadatele OG indică mxmfood.ro; domeniul și HTTPS sunt în curs de configurare."
     },
     "verification": {
       "status": "pending",
@@ -540,6 +542,11 @@
               "name": "button.primary",
               "status": "authored",
               "value": "Explorează meniul"
+            },
+            {
+              "name": "site.demoNotice",
+              "status": "authored",
+              "value": "Website demonstrativ în construcție; prețurile, disponibilitatea, comenzile, conturile, apelul și WhatsApp nu sunt active."
             }
           ],
           "responsive": {
@@ -1065,6 +1072,11 @@
               "name": "menu.cardCategory",
               "status": "authored",
               "value": "Cardurile afișează numele produsului fără eticheta categoriei; filtrele de categorii rămân vizibile."
+            },
+            {
+              "name": "site.demoNotice",
+              "status": "authored",
+              "value": "Website demonstrativ în construcție; prețurile, disponibilitatea, comenzile, conturile, apelul și WhatsApp nu sunt active."
             }
           ],
           "responsive": {
@@ -1104,6 +1116,11 @@
               "name": "section.body",
               "status": "authored",
               "value": "Checkout demonstrativ, fără plasare."
+            },
+            {
+              "name": "site.demoNotice",
+              "status": "authored",
+              "value": "Website demonstrativ în construcție; prețurile, disponibilitatea, comenzile, conturile, apelul și WhatsApp nu sunt active."
             }
           ],
           "responsive": {
@@ -1143,6 +1160,11 @@
               "name": "section.body",
               "status": "authored",
               "value": "Panou demonstrativ cu date fictive."
+            },
+            {
+              "name": "site.demoNotice",
+              "status": "authored",
+              "value": "Website demonstrativ în construcție; prețurile, disponibilitatea, comenzile, conturile, apelul și WhatsApp nu sunt active."
             }
           ],
           "responsive": {
@@ -1182,6 +1204,11 @@
               "name": "section.body",
               "status": "authored",
               "value": "Cronologie demonstrativă, fără comandă reală."
+            },
+            {
+              "name": "site.demoNotice",
+              "status": "authored",
+              "value": "Website demonstrativ în construcție; prețurile, disponibilitatea, comenzile, conturile, apelul și WhatsApp nu sunt active."
             }
           ],
           "responsive": {
