@@ -326,7 +326,7 @@
     "strategy": "preserve",
     "stack": "HTML, CSS și JavaScript fără framework; două pagini de catalog cu sursă comună, coș demonstrativ în localStorage, fluxuri statice pentru checkout, restaurant și status; GitHub Pages.",
     "rationale": "Paginile și contractul comenzilor sunt pregătite fără date comerciale neconfirmate. Supabase va fi conectat ulterior pentru conturi, prețuri, disponibilitate și comenzi reale.",
-    "deployment": "GitHub Pages cu domeniul personalizat mxmfood.ro; DNS Cloudflare necesar pentru activare.",
+    "deployment": "GitHub Pages cu domeniul personalizat mxmfood.ro; DNS Cloudflare configurat pentru apex și www, HTTPS în curs de emitere.",
     "maintenance": "Catalogul se actualizează în generator/menu.json; opțiunile în options.json. docs/pre-supabase-plan.md descrie viitoarea integrare. Fluxurile noi sunt demonstrative."
   },
   "style": {
@@ -482,7 +482,7 @@
       "width": 1200,
       "height": 630,
       "alt": "MXM PIZZA — Noaptea are gust, alături de o pizza ilustrată",
-      "note": "Metadatele OG indică mxmfood.ro; domeniul și HTTPS sunt în curs de configurare."
+      "note": "Metadatele OG indică mxmfood.ro; DNS este configurat, certificatul HTTPS este în curs de emitere."
     },
     "verification": {
       "status": "pending",

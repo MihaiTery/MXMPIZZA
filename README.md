@@ -27,7 +27,7 @@ Site static în limba română pentru meniul MXM PIZZA. Deschide-l printr-un ser
 
 Workflow-ul `.github/workflows/pages.yml` publică ramura `main` prin GitHub Actions. În repo, configurează Settings → Pages → Build and deployment → Source: GitHub Actions. Pagina rămâne `noindex` și marcată preview până la confirmarea datelor comerciale.
 
-Domeniu personalizat pregătit: https://mxmfood.ro/. Publicarea finală depinde de înregistrările DNS din Cloudflare și validarea HTTPS în GitHub Pages.
+Domeniu personalizat pregătit: https://mxmfood.ro/. Înregistrările DNS Cloudflare pentru domeniul principal și www sunt configurate. Certificatul HTTPS GitHub Pages este în curs de emitere.
 
 Pagina `404.html` păstrează identitatea MXM, oferă întoarcere către homepage și meniu și folosește căi absolute de la rădăcina domeniului personalizat, inclusiv pentru URL-uri necunoscute din subdirectoare. Pagina de eroare este `noindex` și nu cere JavaScript.
 
@@ -84,4 +84,4 @@ Sosurile au o grilă proprie și pot fi adăugate în coșul demonstrativ. Două
 
 Toate paginile afișează permanent o bandă „Website demonstrativ în construcție”. La prima vizită dintr-o sesiune se deschide un dialog care explică faptul că prețurile, disponibilitatea, comenzile online, conturile, apelul și WhatsApp nu sunt active. Confirmarea este păstrată doar în `sessionStorage`. Paginile rămân `noindex`. Metadatele publice și pagina 404 sunt pregătite pentru `https://mxmfood.ro/`.
 
-GitHub Pages folosește un workflow Actions; domeniul personalizat se configurează în setările Pages, iar DNS-ul Cloudflare trebuie să indice cele patru adrese A GitHub Pages. Nu se folosește fișier `CNAME` în workflow.
+GitHub Pages folosește un workflow Actions; domeniul personalizat se configurează în setările Pages, iar DNS-ul Cloudflare indică cele patru adrese A GitHub Pages; www are CNAME către mihaitery.github.io. Toate sunt DNS only. Nu se folosește fișier `CNAME` în workflow.
