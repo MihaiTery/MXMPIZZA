@@ -3,7 +3,7 @@ from zipfile import ZipFile
 from xml.etree import ElementTree as ET
 import json,re
 from menu_editorial import polish_item, pizza_50_description
-root=Path('/home/server1/mxm-food')
+root=Path(__file__).resolve().parent
 files=[('pizza','Meniu Pizza 32 cm.docx'),('shaorma','Shaorma fastfood bucuresti site.docx'),('meniu','Meniu fastfood bucuresti.docx'),('paste','meniu paste fastfood site.docx'),('salate','Salate fast food bucuresti site.docx'),('deserturi','Deserturi si bauturi fastfood bucuresti site.docx')]
 items=[]
 for category,name in files:

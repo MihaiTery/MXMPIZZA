@@ -1,6 +1,6 @@
 import json
 from pathlib import Path
-p=Path('/home/server1/mxm-food/docs/website.manifest.json')
+p=Path(__file__).resolve().parent/'docs/website.manifest.json'
 d=json.loads(p.read_text())
 d['siteId']='mxm-pizza'
 d['projectCategory']='production'
