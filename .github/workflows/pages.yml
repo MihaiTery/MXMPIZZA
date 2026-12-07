@@ -33,7 +33,7 @@ jobs:
               -H "Accept: application/vnd.github+json" \
               "https://api.github.com/repos/$GITHUB_REPOSITORY/actions/runs/$GITHUB_RUN_ID/artifacts" \
               | jq -r '[.artifacts[] | select(.name == "github-pages")] | length') || count=0
-            if [ "$count" -eq 1 ]; then exit 0; fi
+            if [ "$count" -ge 1 ]; then sleep 10; exit 0; fi
             sleep 5
           done
           echo "Pages artifact was not indexed in time" >&2
