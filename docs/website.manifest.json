@@ -425,7 +425,7 @@
       "ticker": "Banda de categorii se derulează continuu în buclă; se oprește la hover, în afara ecranului, când fila este ascunsă și pentru prefers-reduced-motion.",
       "configuration": "Dialog nativ pentru opțiuni, cu câmpuri radio pentru Penne/Spaghete, bife pentru extra-uri și sosuri, mesaje de eroare accesibile și adăugare în coș doar după alegerile obligatorii.",
       "demoNotice": "Bandă permanentă și dialog la prima vizită din sesiune, cu confirmare explicită și accesibilă prin tastatură.",
-      "nutrition": "Linkul spre informațiile nutriționale apare lângă grilele de meniu; pagina oferă citire în PDF și acces separat pentru dispozitive fără viewer încorporat."
+      "nutrition": "Linkul spre informațiile nutriționale apare lângă grilele de meniu; pagina afișează toate cele șapte pagini ca imagini, cu navigare internă și acces separat la PDF."
     }
   },
   "performanceEngineering": {
@@ -440,7 +440,7 @@
     "strategies": {
       "criticalMedia": "Logo transparent WebP încărcat prioritar în header, cu dimensiuni intrinseci; pizza este CSS și are dimensiune stabilă.",
       "javascript": "Două fișiere JSON statice și un singur script fără framework; selecțiile sunt procesate local, fără request de checkout.",
-      "loading": "Documentul PDF este încărcat lazy în iframe; linkul de deschidere și descărcare este disponibil imediat.",
+      "loading": "Cele șapte pagini ale documentului sunt imagini WebP cu dimensiuni declarate și încărcare lazy; linkurile pentru deschiderea și descărcarea PDF-ului rămân disponibile imediat.",
       "data": "menu.json și options.json statice; fără backend sau prețuri simulate.",
       "animation": "Banda folosește doar transform CSS; IntersectionObserver și Page Visibility opresc animația când nu este vizibilă."
     },
@@ -1258,7 +1258,7 @@
             {
               "name": "section.body",
               "status": "authored",
-              "value": "Rezumat fidel documentului furnizat, viewer PDF cu 7 pagini și link de descărcare. Valorile sunt orientative; băuturile, cartofii și extra-urile individuale nu au date separate în PDF."
+              "value": "Rezumat fidel documentului furnizat și afișarea celor 7 pagini ca imagini WebP, cu navigare internă și linkuri PDF pentru deschidere și descărcare. Valorile sunt orientative; băuturile, cartofii și extra-urile individuale nu au date separate în PDF."
             },
             {
               "name": "nutrition.source",

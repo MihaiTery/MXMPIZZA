@@ -88,7 +88,7 @@ GitHub Pages folosește un workflow Actions; domeniul personalizat se configurea
 
 ## Valori nutriționale și alergeni
 
-`valori-nutritionale.html` prezintă documentul clientului `Valori-nutritionale-si-alergeni-MXM-FOODc2.pdf` în pagină și oferă deschidere/descărcare directă. Linkul apare lângă grilele de meniu și în footer, plus în checkout-ul demonstrativ. PDF-ul este sursa cifrelor și a matricei de alergeni; pagina rezumă doar instrucțiunile de citire. Documentul nu acoperă băuturile, cartofii sau extra-urile individuale. Site-ul rămâne noindex și demonstrativ; verificarea editorială și vizuală rămâne pending pentru owner. PDF-ul include telefonul `0319909`, în timp ce site-ul păstrează butonul de apel demonstrativ până la confirmarea separată a numărului.
+`valori-nutritionale.html` prezintă cele șapte pagini ale documentului clientului `Valori-nutritionale-si-alergeni-MXM-FOODc2.pdf` ca imagini WebP în pagină, cu legături interne pentru fiecare secțiune și derulare orizontală pentru citirea tabelelor pe mobil. Butoanele pentru deschiderea PDF-ului într-o filă nouă și descărcare își păstrează funcționalitatea. Linkul apare lângă grilele de meniu și în footer, plus în checkout-ul demonstrativ. PDF-ul este sursa cifrelor și a matricei de alergeni; pagina rezumă doar instrucțiunile de citire. Documentul nu acoperă băuturile, cartofii sau extra-urile individuale. Site-ul rămâne noindex și demonstrativ; verificarea editorială și vizuală rămâne pending pentru owner. PDF-ul include telefonul `0319909`, în timp ce site-ul păstrează butonul de apel demonstrativ până la confirmarea separată a numărului.
 
 ## Cod QR pentru pagina nutrițională
 
