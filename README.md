@@ -45,7 +45,7 @@ Poziția fixă a coșului are fallback CSS explicit pentru browsere desktop care
 
 ## Extinderea meniului
 
-Catalogul are 80 de poziții: 55 din documentele clientului, 15 variante pizza de 50 cm, trei supe cremă, cinci băuturi și două variante de cartofi. Variantele de 50 cm nu copiază gramajele de 32 cm; cantitățile și disponibilitatea trebuie confirmate. Supele nu sunt marcate mock; prețurile, gramajele și disponibilitatea rămân neconfirmate. Butonul de apel afișează doar `07xx xxx xxx · DEMO` și nu inițiază apeluri.
+Catalogul are 83 de poziții: 55 din documentele clientului, 15 variante pizza de 50 cm, trei shaorme la farfurie, trei supe cremă, cinci băuturi și două variante de cartofi. Gramajele revizuite sunt în `menu_client_2026_12_10.py`; două detalii neclare din mesaj au fost confirmate ulterior de owner. Prețurile și disponibilitatea rămân neconfirmate. Butonul de apel afișează doar `07xx xxx xxx · DEMO` și nu inițiază apeluri.
 
 Butonul alb „Sună” este fix în dreapta jos, deasupra coșului și a widgetului WhatsApp, pe mobil și desktop. Rămâne demonstrativ.
 
@@ -64,13 +64,13 @@ Numele categoriei nu mai apare pe cardurile produselor din meniul de pe homepage
 Toate cele 15 pizza de 32 cm afișează „32 cm” în denumire; variantele de 50 cm păstrează „50 cm”. Generatorul derivă denumirile de 50 cm înainte să adauge dimensiunea de 32 cm.
 
 
-Eticheta vizibilă „Variantă propusă” a fost eliminată din toate cele 15 variante de pizza de 50 cm, atât din catalog, cât și din generator. Denumirile celor 80 de produse și ale opțiunilor din `options.json` au fost revizuite; nu au fost identificate alte greșeli ortografice certe. Prețurile, gramajele specifice de 50 cm și disponibilitatea rămân neconfirmate. Verificarea vizuală rămâne pending pentru owner.
+Eticheta vizibilă „Variantă propusă” a fost eliminată din toate cele 15 variante de pizza de 50 cm, atât din catalog, cât și din generator. Denumirile celor 83 de produse și ale opțiunilor din `options.json` au fost revizuite; nu au fost identificate alte greșeli ortografice certe. Prețurile și disponibilitatea rămân neconfirmate; gramajele pentru cele 15 variante de 50 cm au fost furnizate și clarificate de client/owner. Verificarea vizuală rămâne pending pentru owner.
 
 ## Revizie editorială meniu
 
 Denumirile celor trei deserturi folosesc „Baclava”, conform preferinței clientului.
 
-`menu_editorial.py` conține corecturile ortografice pentru toate cele 55 de produse din documente. Generatorul aplică aceste corecturi înainte de a crea cele 15 variante pizza de 50 cm. Cele trei supe rămân conform rețetelor furnizate ulterior. Cantitățile și totalurile din documentele originale nu au fost recalculate; la Pizza Quattro Stagioni documentul notează „ciuperci 20” fără unitate, afișată ca „cantitate de confirmat”.
+`menu_editorial.py` conține corecturile ortografice pentru toate cele 55 de produse din documente. Generatorul aplică aceste corecturi înainte de a crea cele 15 variante pizza de 50 cm. Cele trei supe rămân conform rețetelor furnizate ulterior. Corecturile din 10 decembrie 2026 sunt aplicate după documentele originale; la Pizza Quattro Stagioni 32 cm, documentul inițial notează „ciuperci 20” fără unitate, afișată ca „cantitate de confirmat”.
 
 Băuturile adăugate ulterior: Fresh de portocale, Ayran, Heineken 0,33 l, Stella Artois 0,33 l și Ursus 0,33 l. Prețurile și disponibilitatea sunt încă neconfirmate.
 
@@ -88,8 +88,14 @@ GitHub Pages folosește un workflow Actions; domeniul personalizat se configurea
 
 ## Valori nutriționale și alergeni
 
-`valori-nutritionale.html` prezintă cele șapte pagini ale documentului clientului `Valori-nutritionale-si-alergeni-MXM-FOODc2.pdf` ca imagini WebP în pagină, cu legături interne pentru fiecare secțiune și derulare orizontală pentru citirea tabelelor pe mobil. Butoanele pentru deschiderea PDF-ului într-o filă nouă și descărcare își păstrează funcționalitatea. Linkul apare lângă grilele de meniu și în footer, plus în checkout-ul demonstrativ. PDF-ul este sursa cifrelor și a matricei de alergeni; pagina rezumă doar instrucțiunile de citire. Documentul nu acoperă băuturile, cartofii sau extra-urile individuale. Site-ul rămâne noindex și demonstrativ; verificarea editorială și vizuală rămâne pending pentru owner. PDF-ul include telefonul `0319909`, în timp ce site-ul păstrează butonul de apel demonstrativ până la confirmarea separată a numărului.
+`valori-nutritionale.html` prezintă cele șapte pagini ale documentului clientului `Valori-nutritionale-si-alergeni-MXM-FOODc2.pdf` ca imagini WebP în pagină, cu legături interne pentru fiecare secțiune și derulare orizontală pentru citirea tabelelor pe mobil. Butoanele pentru deschiderea PDF-ului într-o filă nouă și descărcare își păstrează funcționalitatea. Linkul apare lângă grilele de meniu și în footer, plus în checkout-ul demonstrativ. Documentul nu acoperă băuturile, cartofii sau extra-urile individuale. Site-ul rămâne noindex și demonstrativ; verificarea editorială și vizuală rămâne pending pentru owner. PDF-ul include telefonul `0319909`, în timp ce site-ul păstrează butonul de apel demonstrativ până la confirmarea separată a numărului.
 
 ## Cod QR pentru pagina nutrițională
 
 `qr-valori-nutritionale-mxmfood.png` și `qr-valori-nutritionale-mxmfood.svg` codifică adresa `https://mxmfood.ro/valori-nutritionale.html`. Certificatul HTTPS trebuie să fie emis de GitHub Pages înainte ca adresa să fie accesibilă fără avertisment de securitate.
+
+## Revizia gramajelor din 10 decembrie 2026
+
+`menu_client_2026_12_10.py` păstrează separat rețetele și totalurile primite de la client. Generatorul `scripts-generate-menu.py` aplică aceste corecturi peste fișierele DOCX originale și produce cele 83 de produse din `menu.json`; rețetele noi nu se pierd la regenerare. Cele trei shaorme la farfurie sunt configurabile ca celelalte shaorme. Sosurile vândute separat au porții de 50 g în `options.json` și în grila meniului.
+
+Ownerul a confirmat 150 g sos de pizza pentru Pizza Tonno e Cipolla 50 cm și chiflă de 50 g la meniul de aripioare picante; ambele rețete însumează astfel gramajele finale solicitate. Totalul de 395 g pentru kebab este suma ingredientelor după înlocuirea sosurilor cu 75 g.

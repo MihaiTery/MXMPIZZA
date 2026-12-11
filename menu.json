@@ -3,7 +3,7 @@
     "id": "p01",
     "category": "pizza",
     "name": "Pizza Margherita 32 cm",
-    "description": "Ingrediente: aluat 320 g, mozzarella 150 g, sos de pizza 50 g, busuioc 20 g, ulei de măsline. Total: 500 g.",
+    "description": "Ingrediente: aluat 320 g, mozzarella 150 g, sos de pizza 50 g, busuioc 20 g, ulei de măsline. Total: 540 g.",
     "price": null,
     "available": null
   },
@@ -11,7 +11,7 @@
     "id": "p02",
     "category": "pizza",
     "name": "Pizza Prosciutto Cotto 32 cm",
-    "description": "Ingrediente: aluat 320 g, mozzarella 100 g, sos de pizza 50 g, șuncă 100 g, busuioc, ulei de măsline. Total: 550 g.",
+    "description": "Ingrediente: aluat 320 g, mozzarella 100 g, sos de pizza 50 g, șuncă 100 g, busuioc, ulei de măsline. Total: 570 g.",
     "price": null,
     "available": null
   },
@@ -19,7 +19,7 @@
     "id": "p03",
     "category": "pizza",
     "name": "Pizza Prosciutto e Funghi 32 cm",
-    "description": "Ingrediente: aluat 320 g, mozzarella 100 g, sos de pizza 50 g, șuncă 100 g, ciuperci 50 g, busuioc, ulei de măsline. Total: 580 g.",
+    "description": "Ingrediente: aluat 320 g, mozzarella 100 g, sos de pizza 50 g, șuncă 100 g, ciuperci 50 g, busuioc, ulei de măsline. Total: 620 g.",
     "price": null,
     "available": null
   },
@@ -27,7 +27,7 @@
     "id": "p04",
     "category": "pizza",
     "name": "Pizza Quattro Stagioni 32 cm",
-    "description": "Ingrediente: aluat 320 g, mozzarella 100 g, sos de pizza 50 g, salam 50 g, șuncă 50 g, ciuperci (cantitate de confirmat), măsline 15 g, busuioc, ulei de măsline. Total: 680 g.",
+    "description": "Ingrediente: aluat 320 g, mozzarella 100 g, sos de pizza 50 g, salam 50 g, șuncă 50 g, ciuperci (cantitate de confirmat), măsline 15 g, busuioc, ulei de măsline. Total: 635 g.",
     "price": null,
     "available": null
   },
@@ -35,7 +35,7 @@
     "id": "p05",
     "category": "pizza",
     "name": "Pizza Capricciosa 32 cm",
-    "description": "Ingrediente: aluat 320 g, mozzarella 100 g, sos de pizza 50 g, șuncă 50 g, ciuperci 50 g, măsline 30 g, ardei capia 30 g, busuioc, ulei de măsline. Total: 630 g.",
+    "description": "Ingrediente: aluat 320 g, mozzarella 100 g, sos de pizza 50 g, șuncă 50 g, ciuperci 50 g, măsline 30 g, ardei capia 30 g, busuioc, ulei de măsline. Total: 650 g.",
     "price": null,
     "available": null
   },
@@ -43,7 +43,7 @@
     "id": "p06",
     "category": "pizza",
     "name": "Pizza Salami 32 cm",
-    "description": "Ingrediente: aluat 320 g, mozzarella 100 g, sos de pizza 50 g, salam napoli 100 g, busuioc, ulei de măsline. Total: 550 g.",
+    "description": "Ingrediente: aluat 320 g, mozzarella 100 g, sos de pizza 50 g, salam napoli 100 g, busuioc, ulei de măsline. Total: 570 g.",
     "price": null,
     "available": null
   },
@@ -51,7 +51,7 @@
     "id": "p07",
     "category": "pizza",
     "name": "Pizza Diavola 32 cm",
-    "description": "Ingrediente: aluat 320 g, mozzarella 100 g, sos de pizza 50 g, salam picant ventricina 100 g, jalapeño 50 g, busuioc, ulei de măsline. Total: 630 g.",
+    "description": "Ingrediente: aluat 320 g, mozzarella 100 g, sos de pizza 50 g, salam picant ventricina 100 g, jalapeño 50 g, busuioc, ulei de măsline. Total: 620 g.",
     "price": null,
     "available": null
   },
@@ -75,7 +75,7 @@
     "id": "p10",
     "category": "pizza",
     "name": "Pizza Carnivora 32 cm",
-    "description": "Ingrediente: aluat 320 g, mozzarella 100 g, sos de pizza 50 g, șuncă 50 g, salam napoli 50 g, bacon 50 g, cârnați 50 g, busuioc, ulei de măsline. Total: 680 g.",
+    "description": "Ingrediente: aluat 320 g, mozzarella 100 g, sos de pizza 50 g, șuncă 50 g, salam napoli 50 g, bacon 50 g, cârnați 50 g, busuioc, ulei de măsline. Total: 670 g.",
     "price": null,
     "available": null
   },
@@ -83,7 +83,7 @@
     "id": "p11",
     "category": "pizza",
     "name": "Pizza Tonno e Cipolla 32 cm",
-    "description": "Ingrediente: aluat 320 g, mozzarella 100 g, sos de pizza 50 g, ton 70 g, ceapă roșie 50 g, măsline 50 g, busuioc, ulei de măsline. Total: 630 g.",
+    "description": "Ingrediente: aluat 320 g, mozzarella 100 g, sos de pizza 50 g, ton 70 g, ceapă roșie 50 g, măsline 50 g, busuioc, ulei de măsline. Total: 640 g.",
     "price": null,
     "available": null
   },
@@ -123,7 +123,7 @@
     "id": "p50-01",
     "category": "pizza50",
     "name": "Pizza Margherita 50 cm",
-    "description": "Ingrediente: aluat, mozzarella, sos de pizza, busuioc, ulei de măsline. Gramajul pentru 50 cm se confirmă.",
+    "description": "Ingrediente: aluat 800 g, sos de pizza 150 g, mozzarella 250 g, busuioc 50 g. Total: 1250 g.",
     "price": null,
     "available": null,
     "source": "client-request"
@@ -132,7 +132,7 @@
     "id": "p50-02",
     "category": "pizza50",
     "name": "Pizza Prosciutto Cotto 50 cm",
-    "description": "Ingrediente: aluat, mozzarella, sos de pizza, șuncă, busuioc, ulei de măsline. Gramajul pentru 50 cm se confirmă.",
+    "description": "Ingrediente: aluat 800 g, mozzarella 200 g, sos de pizza 200 g, șuncă 150 g. Total: 1350 g.",
     "price": null,
     "available": null,
     "source": "client-request"
@@ -141,7 +141,7 @@
     "id": "p50-03",
     "category": "pizza50",
     "name": "Pizza Prosciutto e Funghi 50 cm",
-    "description": "Ingrediente: aluat, mozzarella, sos de pizza, șuncă, ciuperci, busuioc, ulei de măsline. Gramajul pentru 50 cm se confirmă.",
+    "description": "Ingrediente: aluat 800 g, mozzarella 200 g, sos de pizza 150 g, șuncă 150 g, ciuperci 100 g. Total: 1400 g.",
     "price": null,
     "available": null,
     "source": "client-request"
@@ -150,7 +150,7 @@
     "id": "p50-04",
     "category": "pizza50",
     "name": "Pizza Quattro Stagioni 50 cm",
-    "description": "Ingrediente: aluat, mozzarella, sos de pizza, salam, șuncă, ciuperci, măsline, busuioc, ulei de măsline. Gramajul pentru 50 cm se confirmă.",
+    "description": "Ingrediente: aluat 800 g, mozzarella 200 g, sos de pizza 150 g, salam 95 g, șuncă 95 g, ciuperci 95 g, măsline 15 g. Total: 1450 g.",
     "price": null,
     "available": null,
     "source": "client-request"
@@ -159,7 +159,7 @@
     "id": "p50-05",
     "category": "pizza50",
     "name": "Pizza Capricciosa 50 cm",
-    "description": "Ingrediente: aluat, mozzarella, sos de pizza, șuncă, ciuperci, măsline, ardei capia, busuioc, ulei de măsline. Gramajul pentru 50 cm se confirmă.",
+    "description": "Ingrediente: aluat 800 g, mozzarella 200 g, sos de pizza 150 g, șuncă 150 g, ciuperci 100 g, măsline 50 g, anghinare 50 g. Total: 1500 g.",
     "price": null,
     "available": null,
     "source": "client-request"
@@ -168,7 +168,7 @@
     "id": "p50-06",
     "category": "pizza50",
     "name": "Pizza Salami 50 cm",
-    "description": "Ingrediente: aluat, mozzarella, sos de pizza, salam napoli, busuioc, ulei de măsline. Gramajul pentru 50 cm se confirmă.",
+    "description": "Ingrediente: aluat 800 g, mozzarella 200 g, sos de pizza 150 g, salam Napoli 200 g. Total: 1350 g.",
     "price": null,
     "available": null,
     "source": "client-request"
@@ -177,7 +177,7 @@
     "id": "p50-07",
     "category": "pizza50",
     "name": "Pizza Diavola 50 cm",
-    "description": "Ingrediente: aluat, mozzarella, sos de pizza, salam picant ventricina, jalapeño, busuioc, ulei de măsline. Gramajul pentru 50 cm se confirmă.",
+    "description": "Ingrediente: aluat 800 g, mozzarella 200 g, sos de pizza 150 g, ventricina 150 g, jalapeño 100 g. Total: 1400 g.",
     "price": null,
     "available": null,
     "source": "client-request"
@@ -186,7 +186,7 @@
     "id": "p50-08",
     "category": "pizza50",
     "name": "Pizza Quattro Formaggi 50 cm",
-    "description": "Ingrediente: aluat, mozzarella, gorgonzola, parmezan, emmentaler, busuioc, ulei de măsline. Gramajul pentru 50 cm se confirmă.",
+    "description": "Ingrediente: aluat 800 g, mozzarella 200 g, gorgonzola 100 g, parmezan 50 g, brie 100 g. Total: 1250 g.",
     "price": null,
     "available": null,
     "source": "client-request"
@@ -195,7 +195,7 @@
     "id": "p50-09",
     "category": "pizza50",
     "name": "Pizza Hot Cheese 50 cm",
-    "description": "Ingrediente: aluat, mozzarella, gorgonzola, parmezan, jalapeño, busuioc, ulei de măsline. Gramajul pentru 50 cm se confirmă.",
+    "description": "Ingrediente: aluat 800 g, mozzarella 200 g, gorgonzola 100 g, brie 100 g, jalapeño 50 g, parmezan 50 g. Total: 1300 g.",
     "price": null,
     "available": null,
     "source": "client-request"
@@ -204,7 +204,7 @@
     "id": "p50-10",
     "category": "pizza50",
     "name": "Pizza Carnivora 50 cm",
-    "description": "Ingrediente: aluat, mozzarella, sos de pizza, șuncă, salam napoli, bacon, cârnați, busuioc, ulei de măsline. Gramajul pentru 50 cm se confirmă.",
+    "description": "Ingrediente: aluat 800 g, mozzarella 200 g, sos de pizza 170 g, șuncă 70 g, salam Napoli 70 g, bacon 70 g, cârnați 70 g. Total: 1450 g.",
     "price": null,
     "available": null,
     "source": "client-request"
@@ -213,7 +213,7 @@
     "id": "p50-11",
     "category": "pizza50",
     "name": "Pizza Tonno e Cipolla 50 cm",
-    "description": "Ingrediente: aluat, mozzarella, sos de pizza, ton, ceapă roșie, măsline, busuioc, ulei de măsline. Gramajul pentru 50 cm se confirmă.",
+    "description": "Ingrediente: aluat 800 g, mozzarella 200 g, sos de pizza 150 g, ton 100 g, ceapă roșie 100 g, măsline 50 g. Total: 1400 g.",
     "price": null,
     "available": null,
     "source": "client-request"
@@ -222,7 +222,7 @@
     "id": "p50-12",
     "category": "pizza50",
     "name": "Pizza Miky's 50 cm",
-    "description": "Ingrediente: aluat, mozzarella, sos de pizza, cârnați, bacon, porumb, ceapă roșie, ardei capia, busuioc, ulei de măsline. Gramajul pentru 50 cm se confirmă.",
+    "description": "Ingrediente: aluat 800 g, mozzarella 200 g, sos de pizza 150 g, cârnați 75 g, bacon 75 g, ceapă roșie 50 g, porumb 50 g, ardei capia 50 g. Total: 1450 g.",
     "price": null,
     "available": null,
     "source": "client-request"
@@ -231,7 +231,7 @@
     "id": "p50-13",
     "category": "pizza50",
     "name": "Pizza Carbonara 50 cm",
-    "description": "Ingrediente: aluat, mozzarella, sos alb, bacon, ou, parmezan, busuioc, ulei de măsline. Gramajul pentru 50 cm se confirmă.",
+    "description": "Ingrediente: aluat 800 g, mozzarella 200 g, sos alb 150 g, bacon 150 g, ou 50 g, parmezan 50 g. Total: 1400 g.",
     "price": null,
     "available": null,
     "source": "client-request"
@@ -240,7 +240,7 @@
     "id": "p50-14",
     "category": "pizza50",
     "name": "Pizza Pollo 50 cm",
-    "description": "Ingrediente: aluat, mozzarella, sos de pizza, piept de pui, porumb, măsline, busuioc, ulei de măsline. Gramajul pentru 50 cm se confirmă.",
+    "description": "Ingrediente: aluat 800 g, mozzarella 200 g, sos de pizza 150 g, piept de pui 150 g, porumb 50 g, măsline 100 g. Total: 1450 g.",
     "price": null,
     "available": null,
     "source": "client-request"
@@ -249,7 +249,7 @@
     "id": "p50-15",
     "category": "pizza50",
     "name": "Pizza vegetariană 50 cm",
-    "description": "Ingrediente: aluat, mozzarella, sos de pizza, ciuperci, măsline, ceapă roșie, ardei capia, porumb, busuioc, ulei de măsline. Gramajul pentru 50 cm se confirmă.",
+    "description": "Ingrediente: aluat 800 g, mozzarella 150 g, sos de pizza 150 g, ciuperci 100 g, măsline 100 g, ceapă roșie 50 g, ardei capia 50 g, porumb 50 g. Total: 1450 g.",
     "price": null,
     "available": null,
     "source": "client-request"
@@ -258,7 +258,7 @@
     "id": "p16",
     "category": "shaorma",
     "name": "Shaorma de pui mică",
-    "description": "Ingrediente: piept de pui 200 g, lipie 50 g, cartofi 50 g, salate 50 g, sos de maioneză cu usturoi 50 g, ketchup 50 g. Total: 500 g.",
+    "description": "Ingrediente: piept de pui 150 g, lipie 60 g, cartofi 100 g, salate 75 g, sosuri 75 g. Total: 460 g.",
     "price": null,
     "available": null
   },
@@ -266,7 +266,7 @@
     "id": "p17",
     "category": "shaorma",
     "name": "Shaorma de pui mare",
-    "description": "Ingrediente: piept de pui 340 g, lipie 70 g, cartofi 100 g, salate 160 g, sos de maioneză cu usturoi 75 g, ketchup 75 g. Total: 750 g.",
+    "description": "Ingrediente: piept de pui 250 g, lipie 70 g, cartofi 150 g, salate 150 g, sosuri 90 g. Total: 710 g.",
     "price": null,
     "available": null
   },
@@ -274,7 +274,7 @@
     "id": "p18",
     "category": "shaorma",
     "name": "Shaorma de vită-berbecuț mică",
-    "description": "Ingrediente: vită-berbecuț 200 g, lipie 50 g, cartofi 50 g, salate 50 g, ketchup 50 g, sos de maioneză cu usturoi 50 g. Total: 500 g.",
+    "description": "Ingrediente: vită-berbecuț 150 g, lipie 60 g, cartofi 100 g, salate 75 g, sosuri 75 g. Total: 460 g.",
     "price": null,
     "available": null
   },
@@ -282,7 +282,7 @@
     "id": "p19",
     "category": "shaorma",
     "name": "Shaorma de vită-berbecuț mare",
-    "description": "Ingrediente: vită-berbecuț 340 g, lipie 70 g, cartofi 100 g, salate 150 g, ketchup 75 g, sos de maioneză cu usturoi 75 g. Total: 750 g.",
+    "description": "Ingrediente: vită-berbecuț 250 g, lipie 70 g, cartofi 150 g, salate 150 g, sosuri 90 g. Total: 710 g.",
     "price": null,
     "available": null
   },
@@ -290,7 +290,7 @@
     "id": "p20",
     "category": "shaorma",
     "name": "Shaorma mixtă mică",
-    "description": "Ingrediente: pui și vită-berbecuț 200 g, lipie 50 g, cartofi 50 g, salate 50 g, ketchup 50 g, sos de maioneză cu usturoi 50 g. Total: 500 g.",
+    "description": "Ingrediente: pui și vită-berbecuț 150 g, lipie 60 g, cartofi 100 g, salate 75 g, sosuri 75 g. Total: 460 g.",
     "price": null,
     "available": null
   },
@@ -298,7 +298,7 @@
     "id": "p21",
     "category": "shaorma",
     "name": "Shaorma mixtă mare",
-    "description": "Ingrediente: pui și vită-berbecuț 340 g, lipie 70 g, cartofi 100 g, salate 150 g, ketchup 75 g, sos de maioneză cu usturoi 75 g. Total: 750 g.",
+    "description": "Ingrediente: pui și vită-berbecuț 250 g, lipie 70 g, cartofi 150 g, salate 150 g, sosuri 90 g. Total: 710 g.",
     "price": null,
     "available": null
   },
@@ -306,7 +306,7 @@
     "id": "p22",
     "category": "shaorma",
     "name": "Kebab de pui",
-    "description": "Ingrediente: chiflă 120 g, piept de pui 100 g, cartofi 50 g, salate 50 g, ketchup 50 g, maioneză cu usturoi 50 g. Total: 400 g.",
+    "description": "Ingrediente: chiflă 120 g, piept de pui 100 g, cartofi 50 g, salate 50 g, sosuri 75 g. Total: 395 g.",
     "price": null,
     "available": null
   },
@@ -314,7 +314,7 @@
     "id": "p23",
     "category": "shaorma",
     "name": "Kebab de vită-berbecuț",
-    "description": "Ingrediente: chiflă 120 g, vită-berbecuț 100 g, cartofi 50 g, salate 50 g, ketchup 50 g, maioneză cu usturoi 50 g. Total: 400 g.",
+    "description": "Ingrediente: chiflă 120 g, vită-berbecuț 100 g, cartofi 50 g, salate 50 g, sosuri 75 g. Total: 395 g.",
     "price": null,
     "available": null
   },
@@ -322,7 +322,7 @@
     "id": "p24",
     "category": "shaorma",
     "name": "Kebab mixt",
-    "description": "Ingrediente: chiflă 120 g, pui și vită-berbecuț 100 g, cartofi 50 g, salate 50 g, ketchup 50 g, maioneză cu usturoi 50 g. Total: 400 g.",
+    "description": "Ingrediente: chiflă 120 g, pui și vită-berbecuț 100 g, cartofi 50 g, salate 50 g, sosuri 75 g. Total: 395 g.",
     "price": null,
     "available": null
   },
@@ -330,7 +330,7 @@
     "id": "p25",
     "category": "shaorma",
     "name": "Shaorma cheese cu pui",
-    "description": "Ingrediente: pui 200 g, lipie 50 g, cartofi 50 g, salate 50 g, cheddar 50 g, ketchup 50 g, maioneză cu usturoi 50 g. Total: 550 g.",
+    "description": "Ingrediente: pui 150 g, lipie 60 g, cartofi 50 g, legume 30 g, sosuri 75 g, cheddar 50 g, ceapă crispy 10 g. Total: 425 g.",
     "price": null,
     "available": null
   },
@@ -338,15 +338,42 @@
     "id": "p26",
     "category": "shaorma",
     "name": "Shaorma cheese cu vită-berbecuț",
-    "description": "Ingrediente: vită-berbecuț 340 g, lipie 70 g, cartofi 100 g, salate 100 g, cheddar 70 g, ketchup 75 g, maioneză cu usturoi 75 g. Total: 800 g.",
+    "description": "Ingrediente: vită-berbecuț 150 g, lipie 60 g, cartofi 50 g, legume 30 g, sosuri 75 g, cheddar 50 g, ceapă crispy 10 g. Total: 425 g.",
     "price": null,
     "available": null
+  },
+  {
+    "id": "shawarma-plate-chicken",
+    "category": "shaorma",
+    "name": "Shaorma de pui la farfurie",
+    "description": "Ingrediente: piept de pui 320 g, cartofi 150 g, salate 160 g, sosuri 100 g. Total: 730 g.",
+    "price": null,
+    "available": null,
+    "source": "client-2026-12-10"
+  },
+  {
+    "id": "shawarma-plate-beef",
+    "category": "shaorma",
+    "name": "Shaorma de vită-berbecuț la farfurie",
+    "description": "Ingrediente: vită-berbecuț 320 g, cartofi 150 g, salate 160 g, sosuri 100 g. Total: 730 g.",
+    "price": null,
+    "available": null,
+    "source": "client-2026-12-10"
+  },
+  {
+    "id": "shawarma-plate-mixed",
+    "category": "shaorma",
+    "name": "Shaorma mixtă la farfurie",
+    "description": "Ingrediente: pui și vită-berbecuț 320 g, cartofi 150 g, salate 160 g, sosuri 100 g. Total: 730 g.",
+    "price": null,
+    "available": null,
+    "source": "client-2026-12-10"
   },
   {
     "id": "p27",
     "category": "meniu",
     "name": "Meniu crispy",
-    "description": "Ingrediente: crispy 200 g, cartofi prăjiți 150 g, sos de usturoi 50 g, ketchup 50 g, salate 100 g, chiflă 50 g. Total: 450 g.",
+    "description": "Ingrediente: crispy 200 g, cartofi prăjiți 150 g, salate 100 g, sosuri 90 g, chiflă 50 g. Total: 590 g.",
     "price": null,
     "available": null
   },
@@ -354,7 +381,7 @@
     "id": "p28",
     "category": "meniu",
     "name": "Meniu aripioare de pui",
-    "description": "Ingrediente: aripioare de pui 250 g, cartofi prăjiți 100 g, salate 100 g, sos de usturoi 50 g, ketchup 50 g, chiflă 50 g. Total: 500 g.",
+    "description": "Ingrediente: aripioare de pui 250 g, cartofi prăjiți 100 g, salate 100 g, sosuri 90 g, chiflă 50 g. Total: 590 g.",
     "price": null,
     "available": null
   },
@@ -362,7 +389,7 @@
     "id": "p29",
     "category": "meniu",
     "name": "Meniu aripioare picante",
-    "description": "Ingrediente: aripioare picante 250 g, cartofi prăjiți 100 g, salate 100 g, sos Anatolya 50 g. Total: 500 g.",
+    "description": "Ingrediente: aripioare picante 250 g, cartofi prăjiți 100 g, salate 100 g, sosuri 90 g, chiflă 50 g. Total: 590 g.",
     "price": null,
     "available": null
   },
@@ -370,7 +397,7 @@
     "id": "p30",
     "category": "meniu",
     "name": "Meniu nuggets de pui",
-    "description": "Ingrediente: nuggets de pui 200 g, cartofi prăjiți 100 g, sos de maioneză 50 g. Total: 350 g.",
+    "description": "Ingrediente: nuggets de pui 200 g, cartofi prăjiți 100 g, salate 100 g, sosuri 90 g, chiflă 50 g. Total: 540 g.",
     "price": null,
     "available": null
   },
@@ -420,7 +447,7 @@
     "id": "p34",
     "category": "paste",
     "name": "Paste arrabbiata",
-    "description": "Ingrediente: paste 225 g, sos de roșii 50 g, ardei iute 20 g, ulei de măsline, busuioc, sare, piper. Total: 300 g.",
+    "description": "Ingrediente: paste 225 g, sos de roșii 50 g, ardei iute 25 g, ulei de măsline, busuioc, sare, piper. Total: 300 g.",
     "price": null,
     "available": null
   },
@@ -428,7 +455,7 @@
     "id": "p35",
     "category": "paste",
     "name": "Paste amatriciana",
-    "description": "Ingrediente: paste 225 g, sos de roșii 50 g, guanciale 50 g, busuioc, ulei de măsline, sare, piper. Total: 320 g.",
+    "description": "Ingrediente: paste 225 g, sos de roșii 50 g, guanciale 45 g, busuioc, ulei de măsline, sare, piper. Total: 320 g.",
     "price": null,
     "available": null
   },
@@ -436,7 +463,7 @@
     "id": "p36",
     "category": "paste",
     "name": "Paste carbonara",
-    "description": "Ingrediente: paste 225 g, ou 30 g, parmezan 30 g, guanciale 50 g, ulei de măsline, sare, piper. Total: 350 g.",
+    "description": "Ingrediente: paste 225 g, ou 30 g, parmezan 30 g, guanciale 50 g, ulei de măsline, sare, piper. Total: 335 g.",
     "price": null,
     "available": null
   },
@@ -444,7 +471,7 @@
     "id": "p37",
     "category": "paste",
     "name": "Paste cu pui și ciuperci",
-    "description": "Ingrediente: paste 225 g, Gran Cucina 50 g, piept de pui 50 g, ciuperci 70 g, busuioc, ulei de măsline, nucșoară 5 g, usturoi, sare și piper. Total: 360 g.",
+    "description": "Ingrediente: paste 225 g, Gran Cucina 50 g, piept de pui 50 g, ciuperci 70 g, busuioc, ulei de măsline, nucșoară 5 g, usturoi, sare și piper. Total: 400 g.",
     "price": null,
     "available": null
   },
@@ -452,7 +479,7 @@
     "id": "p38",
     "category": "paste",
     "name": "Paste quattro formaggi",
-    "description": "Ingrediente: paste 225 g, Gran Cucina 50 g, gorgonzola 50 g, parmezan 20 g, emmentaler 20 g, ulei de măsline, sare și piper. Total: 350 g.",
+    "description": "Ingrediente: paste 225 g, Gran Cucina 50 g, gorgonzola 50 g, parmezan 20 g, brie 20 g, ulei de măsline, sare și piper. Total: 365 g.",
     "price": null,
     "available": null
   },

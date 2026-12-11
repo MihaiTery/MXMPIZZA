@@ -78,14 +78,3 @@ def polish_item(item):
  if item['id'] in ('p20','p21'):
   item['description']=item['description'].replace('pui, vită-berbecuț','pui și vită-berbecuț')
  return item
-
-
-def pizza_50_description(description):
- ingredients=description.split(' Total: ')[0].removeprefix('Ingrediente: ').rstrip('.')
- ingredients=re.sub(r'\b\d+\s*g\b','',ingredients)
- ingredients=re.sub(r'\s*\(cantitate de confirmat\)','',ingredients)
- # One source quantity has no unit ("ciuperci 20"); do not copy it into a 50 cm recipe.
- ingredients=re.sub(r'\bciuperci\s+20\b','ciuperci',ingredients)
- ingredients=re.sub(r'\s*,\s*',', ',ingredients)
- ingredients=re.sub(r'\s+',' ',ingredients).strip(' ,.;')
- return f'Ingrediente: {ingredients}. Gramajul pentru 50 cm se confirmă.'

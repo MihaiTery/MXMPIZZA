@@ -648,7 +648,7 @@
             "fingerprint": "1ea3ec41f6a0401b80a301006d6249773226281d441a0dbf893b792dd501d64b",
             "brandAnchor": {
               "brand": "MXM PIZZA",
-              "offer": "80 de produse și variante în meniul principal, 13 sosuri și configurare demo pentru pizza, paste și shaorma",
+              "offer": "83 de produse și variante în meniul principal, 13 sosuri și configurare demo pentru pizza, paste și shaorma",
               "audience": "clienți din București",
               "goal": "meniu complet și pregătire pentru comenzi online"
             },
@@ -775,7 +775,7 @@
             {
               "name": "section.body",
               "status": "authored",
-              "value": "80 de produse și variante, cu configurator pentru pizza, paste și shaorma; prețurile sunt în curs de confirmare."
+              "value": "83 de produse și variante, cu configurator pentru pizza, paste și shaorma; prețurile sunt în curs de confirmare."
             },
             {
               "name": "section.heading",
@@ -785,7 +785,7 @@
             {
               "name": "features.items",
               "status": "authored",
-              "value": "80 de produse și variante în menu.json, inclusiv două variante de cartofi; pizza, pastele și shaorma au opțiuni configurabile."
+              "value": "83 de produse și variante în menu.json, inclusiv două variante de cartofi; pizza, pastele și shaorma au opțiuni configurabile."
             },
             {
               "name": "menu.copyCorrection",
@@ -1258,7 +1258,7 @@
             {
               "name": "section.body",
               "status": "authored",
-              "value": "Rezumat fidel documentului furnizat și afișarea celor 7 pagini ca imagini WebP, cu navigare internă și linkuri PDF pentru deschidere și descărcare. Valorile sunt orientative; băuturile, cartofii și extra-urile individuale nu au date separate în PDF."
+              "value": "Afișarea celor 7 pagini ca imagini WebP, cu navigare internă și linkuri PDF. Băuturile, cartofii și extra-urile individuale nu au date separate în PDF."
             },
             {
               "name": "nutrition.source",

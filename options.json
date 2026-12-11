@@ -156,79 +156,92 @@
       "id": "ketchup-dulce",
       "name": "Ketchup dulce",
       "price": null,
-      "available": null
+      "available": null,
+      "portionGrams": 50
     },
     {
       "id": "ketchup-picant",
       "name": "Ketchup picant",
       "price": null,
-      "available": null
+      "available": null,
+      "portionGrams": 50
     },
     {
       "id": "maioneza-simpla",
       "name": "Maioneză simplă",
       "price": null,
-      "available": null
+      "available": null,
+      "portionGrams": 50
     },
     {
       "id": "maioneza-usturoi",
       "name": "Maioneză cu usturoi",
       "price": null,
-      "available": null
+      "available": null,
+      "portionGrams": 50
     },
     {
       "id": "anatolia",
       "name": "Sos Anatolia",
       "price": null,
-      "available": null
+      "available": null,
+      "portionGrams": 50
     },
     {
       "id": "sfecla",
       "name": "Sos de sfeclă",
       "price": null,
-      "available": null
+      "available": null,
+      "portionGrams": 50
     },
     {
       "id": "tzatziki",
       "name": "Tzatziki",
       "price": null,
-      "available": null
+      "available": null,
+      "portionGrams": 50
     },
     {
       "id": "masline",
       "name": "Sos de măsline",
       "price": null,
-      "available": null
+      "available": null,
+      "portionGrams": 50
     },
     {
       "id": "harissa",
       "name": "Harissa",
       "price": null,
-      "available": null
+      "available": null,
+      "portionGrams": 50
     },
     {
       "id": "rodie",
       "name": "Sos de rodie",
       "price": null,
-      "available": null
+      "available": null,
+      "portionGrams": 50
     },
     {
       "id": "hummus",
       "name": "Sos hummus",
       "price": null,
-      "available": null
+      "available": null,
+      "portionGrams": 50
     },
     {
       "id": "rosii-dulce",
       "name": "Sos de roșii dulce",
       "price": null,
-      "available": null
+      "available": null,
+      "portionGrams": 50
     },
     {
       "id": "rosii-picant",
       "name": "Sos de roșii picant",
       "price": null,
-      "available": null
+      "available": null,
+      "portionGrams": 50
     }
   ],
   "rules": {

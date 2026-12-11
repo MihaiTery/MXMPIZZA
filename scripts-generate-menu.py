@@ -2,7 +2,8 @@ from pathlib import Path
 from zipfile import ZipFile
 from xml.etree import ElementTree as ET
 import json,re
-from menu_editorial import polish_item, pizza_50_description
+from menu_editorial import polish_item
+from menu_client_2026_12_10 import apply_client_recipe, pizza_50_recipe, plate_products
 root=Path(__file__).resolve().parent
 files=[('pizza','Meniu Pizza 32 cm.docx'),('shaorma','Shaorma fastfood bucuresti site.docx'),('meniu','Meniu fastfood bucuresti.docx'),('paste','meniu paste fastfood site.docx'),('salate','Salate fast food bucuresti site.docx'),('deserturi','Deserturi si bauturi fastfood bucuresti site.docx')]
 items=[]
@@ -25,12 +26,12 @@ for category,name in files:
   if title:
    detail=re.sub(r'\s+',' ',detail).replace('ciuoerci','ciuperci').replace('uesturoi','usturoi').replace('ketchp','ketchup')
    items.append({'id':f'p{len(items)+1:02d}','category':subcat,'name':title[0].upper()+title[1:],'description':detail,'price':None,'available':None})
-items=[polish_item(item) for item in items]
-# Product extensions requested for the website preview. The 32 cm recipes are the source;
-# exact 50 cm weights require client confirmation.
+items=[apply_client_recipe(polish_item(item)) for item in items]
+# Product extensions requested for the website preview. The 50 cm recipes and
+# later gram corrections are maintained separately from the original DOCX files.
 pizza50=[]
 for n, item in enumerate((x for x in items if x['category']=='pizza'), 1):
- ingredients=pizza_50_description(item['description'])
+ ingredients=pizza_50_recipe(item['id'])
  pizza50.append({'id':f'p50-{n:02d}','category':'pizza50','name':item['name']+' 50 cm','description':ingredients,'price':None,'available':None,'source':'client-request'})
 # Add the size only after deriving the 50 cm names from the original pizza names.
 for item in items:
@@ -42,6 +43,8 @@ soups=[
 ]
 pizza_end=next(i for i,x in enumerate(items) if x['category']!='pizza')
 items[pizza_end:pizza_end]=pizza50
+plate_at=next(i for i,x in enumerate(items) if x['category']=='meniu')
+items[plate_at:plate_at]=plate_products()
 soup_at=next(i for i,x in enumerate(items) if x['category']=='deserturi')
 items[soup_at:soup_at]=soups
 new_drinks=[
