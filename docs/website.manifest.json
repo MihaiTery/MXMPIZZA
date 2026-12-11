@@ -489,7 +489,7 @@
     "socialImage": {
       "status": "authored",
       "source": "assets/share.png",
-      "url": "https://mihaitery.github.io/MXMPIZZA/assets/share.png",
+      "url": "https://brandforgeultd.github.io/MXMPIZZA/assets/share.png",
       "width": 1200,
       "height": 630,
       "alt": "MXM PIZZA — Noaptea are gust, alături de o pizza ilustrată",
@@ -648,7 +648,7 @@
             "fingerprint": "1ea3ec41f6a0401b80a301006d6249773226281d441a0dbf893b792dd501d64b",
             "brandAnchor": {
               "brand": "MXM PIZZA",
-              "offer": "83 de produse și variante în meniul principal, 13 sosuri și configurare demo pentru pizza, paste și shaorma",
+              "offer": "84 de produse și variante în meniul principal, 13 sosuri și configurare demo pentru pizza, paste și shaorma",
               "audience": "clienți din București",
               "goal": "meniu complet și pregătire pentru comenzi online"
             },
@@ -775,7 +775,7 @@
             {
               "name": "section.body",
               "status": "authored",
-              "value": "83 de produse și variante, cu configurator pentru pizza, paste și shaorma; prețurile sunt în curs de confirmare."
+              "value": "84 de produse și variante, cu configurator pentru pizza, paste și shaorma; prețurile sunt în curs de confirmare."
             },
             {
               "name": "section.heading",
@@ -785,7 +785,7 @@
             {
               "name": "features.items",
               "status": "authored",
-              "value": "83 de produse și variante în menu.json, inclusiv două variante de cartofi; pizza, pastele și shaorma au opțiuni configurabile."
+              "value": "84 de produse și variante în menu.json, inclusiv două variante de cartofi; pizza, pastele și shaorma au opțiuni configurabile."
             },
             {
               "name": "menu.copyCorrection",

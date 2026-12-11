@@ -1,4 +1,4 @@
-"""Client recipe updates received on 10 December 2026.
+"""Client recipe updates received on 10–11 December 2026.
 
 Keep these overrides separate from the original DOCX files. The two unclear
 ingredients were confirmed by the site owner during implementation.
@@ -41,7 +41,7 @@ TOTALS = {
 }
 
 PIZZA_50 = {
-    'p01': ('aluat 800 g, sos de pizza 150 g, mozzarella 250 g, busuioc 50 g', 1250),
+    'p01': ('aluat 800 g, sos de pizza 150 g, mozzarella 250 g, busuioc 50 g', 1200),
     'p02': ('aluat 800 g, mozzarella 200 g, sos de pizza 200 g, șuncă 150 g', 1350),
     'p03': ('aluat 800 g, mozzarella 200 g, sos de pizza 150 g, șuncă 150 g, ciuperci 100 g', 1400),
     'p04': ('aluat 800 g, mozzarella 200 g, sos de pizza 150 g, salam 95 g, șuncă 95 g, ciuperci 95 g, măsline 15 g', 1450),
@@ -63,6 +63,18 @@ SHAORMA_FARFURIE = [
     ('shawarma-plate-beef', 'Shaorma de vită-berbecuț la farfurie', 'vită-berbecuț'),
     ('shawarma-plate-mixed', 'Shaorma mixtă la farfurie', 'pui și vită-berbecuț'),
 ]
+
+
+def cheese_mixed_product():
+    return {
+        'id': 'shawarma-cheese-mixed',
+        'category': 'shaorma',
+        'name': 'Shaorma cheese mixtă',
+        'description': 'Ingrediente: pui și vită-berbecuț 150 g, cartofi 50 g, legume 30 g, sosuri 75 g, cheddar 50 g, ceapă crispy 10 g, lipie 60 g. Total: 425 g.',
+        'price': None,
+        'available': None,
+        'source': 'client-2026-12-11',
+    }
 
 
 def apply_client_recipe(item):

@@ -123,7 +123,7 @@
     "id": "p50-01",
     "category": "pizza50",
     "name": "Pizza Margherita 50 cm",
-    "description": "Ingrediente: aluat 800 g, sos de pizza 150 g, mozzarella 250 g, busuioc 50 g. Total: 1250 g.",
+    "description": "Ingrediente: aluat 800 g, sos de pizza 150 g, mozzarella 250 g, busuioc 50 g. Total: 1200 g.",
     "price": null,
     "available": null,
     "source": "client-request"
@@ -341,6 +341,15 @@
     "description": "Ingrediente: vită-berbecuț 150 g, lipie 60 g, cartofi 50 g, legume 30 g, sosuri 75 g, cheddar 50 g, ceapă crispy 10 g. Total: 425 g.",
     "price": null,
     "available": null
+  },
+  {
+    "id": "shawarma-cheese-mixed",
+    "category": "shaorma",
+    "name": "Shaorma cheese mixtă",
+    "description": "Ingrediente: pui și vită-berbecuț 150 g, cartofi 50 g, legume 30 g, sosuri 75 g, cheddar 50 g, ceapă crispy 10 g, lipie 60 g. Total: 425 g.",
+    "price": null,
+    "available": null,
+    "source": "client-2026-12-11"
   },
   {
     "id": "shawarma-plate-chicken",

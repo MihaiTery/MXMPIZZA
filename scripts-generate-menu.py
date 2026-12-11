@@ -3,7 +3,7 @@ from zipfile import ZipFile
 from xml.etree import ElementTree as ET
 import json,re
 from menu_editorial import polish_item
-from menu_client_2026_12_10 import apply_client_recipe, pizza_50_recipe, plate_products
+from menu_client_2026_12_10 import apply_client_recipe, pizza_50_recipe, plate_products, cheese_mixed_product
 root=Path(__file__).resolve().parent
 files=[('pizza','Meniu Pizza 32 cm.docx'),('shaorma','Shaorma fastfood bucuresti site.docx'),('meniu','Meniu fastfood bucuresti.docx'),('paste','meniu paste fastfood site.docx'),('salate','Salate fast food bucuresti site.docx'),('deserturi','Deserturi si bauturi fastfood bucuresti site.docx')]
 items=[]
@@ -43,6 +43,8 @@ soups=[
 ]
 pizza_end=next(i for i,x in enumerate(items) if x['category']!='pizza')
 items[pizza_end:pizza_end]=pizza50
+cheese_at=next(i for i,x in enumerate(items) if x['id']=='p26')+1
+items.insert(cheese_at,cheese_mixed_product())
 plate_at=next(i for i,x in enumerate(items) if x['category']=='meniu')
 items[plate_at:plate_at]=plate_products()
 soup_at=next(i for i,x in enumerate(items) if x['category']=='deserturi')

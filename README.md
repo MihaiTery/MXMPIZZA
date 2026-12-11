@@ -45,7 +45,7 @@ Poziția fixă a coșului are fallback CSS explicit pentru browsere desktop care
 
 ## Extinderea meniului
 
-Catalogul are 83 de poziții: 55 din documentele clientului, 15 variante pizza de 50 cm, trei shaorme la farfurie, trei supe cremă, cinci băuturi și două variante de cartofi. Gramajele revizuite sunt în `menu_client_2026_12_10.py`; două detalii neclare din mesaj au fost confirmate ulterior de owner. Prețurile și disponibilitatea rămân neconfirmate. Butonul de apel afișează doar `07xx xxx xxx · DEMO` și nu inițiază apeluri.
+Catalogul are 84 de poziții: 55 din documentele clientului, 15 variante pizza de 50 cm, trei shaorme la farfurie, o shaorma cheese mixtă, trei supe cremă, cinci băuturi și două variante de cartofi. Gramajele revizuite sunt în `menu_client_2026_12_10.py`; două detalii neclare din mesaj au fost confirmate ulterior de owner. Prețurile și disponibilitatea rămân neconfirmate. Butonul de apel afișează doar `07xx xxx xxx · DEMO` și nu inițiază apeluri.
 
 Butonul alb „Sună” este fix în dreapta jos, deasupra coșului și a widgetului WhatsApp, pe mobil și desktop. Rămâne demonstrativ.
 
@@ -64,7 +64,7 @@ Numele categoriei nu mai apare pe cardurile produselor din meniul de pe homepage
 Toate cele 15 pizza de 32 cm afișează „32 cm” în denumire; variantele de 50 cm păstrează „50 cm”. Generatorul derivă denumirile de 50 cm înainte să adauge dimensiunea de 32 cm.
 
 
-Eticheta vizibilă „Variantă propusă” a fost eliminată din toate cele 15 variante de pizza de 50 cm, atât din catalog, cât și din generator. Denumirile celor 83 de produse și ale opțiunilor din `options.json` au fost revizuite; nu au fost identificate alte greșeli ortografice certe. Prețurile și disponibilitatea rămân neconfirmate; gramajele pentru cele 15 variante de 50 cm au fost furnizate și clarificate de client/owner. Verificarea vizuală rămâne pending pentru owner.
+Eticheta vizibilă „Variantă propusă” a fost eliminată din toate cele 15 variante de pizza de 50 cm, atât din catalog, cât și din generator. Denumirile celor 84 de produse și ale opțiunilor din `options.json` au fost revizuite; nu au fost identificate alte greșeli ortografice certe. Prețurile și disponibilitatea rămân neconfirmate; gramajele pentru cele 15 variante de 50 cm au fost furnizate și clarificate de client/owner. Verificarea vizuală rămâne pending pentru owner.
 
 ## Revizie editorială meniu
 
@@ -84,7 +84,7 @@ Sosurile au o grilă proprie și pot fi adăugate în coșul demonstrativ. Două
 
 Toate paginile afișează permanent o bandă „Website demonstrativ în construcție”. La prima vizită dintr-o sesiune se deschide un dialog care explică faptul că prețurile, disponibilitatea, comenzile online, conturile, apelul și WhatsApp nu sunt active. Confirmarea este păstrată doar în `sessionStorage`. Paginile rămân `noindex`. Metadatele publice și pagina 404 sunt pregătite pentru `https://mxmfood.ro/`.
 
-GitHub Pages folosește un workflow Actions; domeniul personalizat se configurează în setările Pages, iar DNS-ul Cloudflare indică cele patru adrese A GitHub Pages; www are CNAME către mihaitery.github.io. Toate sunt DNS only. Nu se folosește fișier `CNAME` în workflow.
+GitHub Pages folosește un workflow Actions; domeniul personalizat se configurează în setările Pages, iar DNS-ul Cloudflare indică cele patru adrese A GitHub Pages; www are CNAME către brandforgeultd.github.io. Toate sunt DNS only. Nu se folosește fișier `CNAME` în workflow.
 
 ## Valori nutriționale și alergeni
 
@@ -96,6 +96,6 @@ GitHub Pages folosește un workflow Actions; domeniul personalizat se configurea
 
 ## Revizia gramajelor din 10 decembrie 2026
 
-`menu_client_2026_12_10.py` păstrează separat rețetele și totalurile primite de la client. Generatorul `scripts-generate-menu.py` aplică aceste corecturi peste fișierele DOCX originale și produce cele 83 de produse din `menu.json`; rețetele noi nu se pierd la regenerare. Cele trei shaorme la farfurie sunt configurabile ca celelalte shaorme. Sosurile vândute separat au porții de 50 g în `options.json` și în grila meniului.
+`menu_client_2026_12_10.py` păstrează separat rețetele și totalurile primite de la client. Generatorul `scripts-generate-menu.py` aplică aceste corecturi peste fișierele DOCX originale și produce cele 84 de produse din `menu.json`; rețetele noi nu se pierd la regenerare. Cele trei shaorme la farfurie și shaorma cheese mixtă sunt configurabile ca celelalte shaorme. Sosurile vândute separat au porții de 50 g în `options.json` și în grila meniului.
 
 Ownerul a confirmat 150 g sos de pizza pentru Pizza Tonno e Cipolla 50 cm și chiflă de 50 g la meniul de aripioare picante; ambele rețete însumează astfel gramajele finale solicitate. Totalul de 395 g pentru kebab este suma ingredientelor după înlocuirea sosurilor cu 75 g.
